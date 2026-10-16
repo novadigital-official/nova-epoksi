@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import Script from 'next/script';
 import { Plus_Jakarta_Sans, JetBrains_Mono } from 'next/font/google';
+import FloatingActionWidget from '../components/FloatingActionWidget';
 import '../style.css';
 
 export const viewport: Viewport = {
@@ -87,9 +88,22 @@ const jsonLd = {
       'image': 'https://www.antalyaepoksizemin.com.tr/images/real-factory.jpg',
       'address': {
         '@type': 'PostalAddress',
+        'streetAddress': 'Kültür Mahallesi 3856 Sokak',
         'addressLocality': 'Kepez',
         'addressRegion': 'Antalya',
+        'postalCode': '07090',
         'addressCountry': 'TR'
+      },
+      'geo': {
+        '@type': 'GeoCoordinates',
+        'latitude': 36.9081,
+        'longitude': 30.6558
+      },
+      'openingHoursSpecification': {
+        '@type': 'OpeningHoursSpecification',
+        'dayOfWeek': ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+        'opens': '08:00',
+        'closes': '19:00'
       },
       'areaServed': ['Antalya', 'Döşemealtı OSB', 'Kepez', 'Muratpaşa', 'Konyaaltı', 'Manavgat', 'Alanya'],
       'parentOrganization': {
@@ -153,6 +167,11 @@ export default function RootLayout({
       suppressHydrationWarning
     >
       <head>
+        {/* GEO META — Yerel arama sıralaması için kritik */}
+        <meta name="geo.region" content="TR-07" />
+        <meta name="geo.placename" content="Antalya" />
+        <meta name="geo.position" content="36.9081;30.6558" />
+        <meta name="ICBM" content="36.9081, 30.6558" />
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-8SCEK4XXGF"
           strategy="afterInteractive"
@@ -172,6 +191,8 @@ export default function RootLayout({
       </head>
       <body className="font-sans antialiased bg-[#F8FAFC] text-slate-900 selection:bg-amber-500 selection:text-slate-950 min-h-screen relative overflow-x-hidden" suppressHydrationWarning>
         {children}
+        {/* FloatingActionWidget layout'ta — tüm sayfalar otomatik alır */}
+        <FloatingActionWidget />
       </body>
     </html>
   );

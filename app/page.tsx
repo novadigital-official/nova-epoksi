@@ -7,7 +7,7 @@ import EpoksiTeknikSurec from '../components/EpoksiTeknikSurec';
 import BitirdigimizIsler from '../components/BitirdigimizIsler';
 import FiyatStratejisi2026 from '../components/FiyatStratejisi2026';
 import FAQSection from '../components/FAQSection';
-import FloatingActionWidget from '../components/FloatingActionWidget';
+
 
 export default function AntalyaEpoksiMasterSalesPage() {
   return (
@@ -327,8 +327,6 @@ export default function AntalyaEpoksiMasterSalesPage() {
         <TrustBadges />
       </section>
 
-      {/* 14. UNIFIED FLOATING ACTION WIDGET */}
-      <FloatingActionWidget />
 
       {/* 15. FOOTER */}
       <footer className="bg-[#0B1120] text-slate-400 py-10 sm:py-12 text-xs border-t border-slate-800 w-full">
