@@ -4,9 +4,31 @@
 // NOVA EPOKSI ANTALYA — ARTISANAL FLOATING ACTIONS (CLEAN SVGS)
 // ═══════════════════════════════════════════════════════════
 
-import React from 'react';
+import React, { useEffect } from 'react';
+
+type GtagWindow = Window & { gtag?: (...args: unknown[]) => void };
 
 export default function FloatingActionWidget() {
+  // Site-wide phone/WhatsApp click tracking. The widget lives in the root layout,
+  // so one delegated listener covers every page.
+  useEffect(() => {
+    const handleClick = (event: MouseEvent) => {
+      const target = event.target as Element | null;
+      const link = target?.closest?.('a[href^="tel:"], a[href*="wa.me/"]');
+      if (!link) return;
+
+      const isPhone = (link.getAttribute('href') ?? '').startsWith('tel:');
+      (window as GtagWindow).gtag?.('event', isPhone ? 'contact_phone_click' : 'contact_whatsapp_click', {
+        lead_category: isPhone ? 'Epoksi Telefon' : 'Epoksi WhatsApp',
+        page_path: window.location.pathname,
+        transport_type: 'beacon',
+      });
+    };
+
+    document.addEventListener('click', handleClick);
+    return () => document.removeEventListener('click', handleClick);
+  }, []);
+
   return (
     <aside aria-label="Hızlı İletişim Kanalları" className="fixed bottom-6 right-4 sm:bottom-8 sm:right-6 z-50 flex flex-col items-end gap-3 pointer-events-auto select-none">
       
