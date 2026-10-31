@@ -6,7 +6,10 @@ import TeklifHesaplayici from '../../components/TeklifHesaplayici';
 export const metadata: Metadata = {
   title: 'Antalya Fabrika Epoksi Zemin Kaplama | Nova Epoksi',
   description: 'Döşemealtı OSB ve Antalya fabrika zemin kaplama. Forklift ve ağır yük garantili multilayer epoksi çözümleri.',
-  keywords: ['fabrika epoksi antalya', 'depo zemin kaplama antalya', 'döşemealtı osb epoksi']
+  keywords: ['fabrika epoksi antalya', 'depo zemin kaplama antalya', 'döşemealtı osb epoksi'],
+  alternates: {
+    canonical: 'https://www.antalyaepoksizemin.com.tr/fabrika-epoksi-kaplama',
+  },
 };
 
 export default function FabrikaEpoksiPage() {

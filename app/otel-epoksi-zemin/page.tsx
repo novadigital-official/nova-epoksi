@@ -6,7 +6,10 @@ import TeklifHesaplayici from '../../components/TeklifHesaplayici';
 export const metadata: Metadata = {
   title: 'Antalya Otel & Lobi Epoksi Zemin Kaplama | Nova Epoksi',
   description: 'Otel lobi, balo salonı ve mutfak alanları için yüksek prestijli metalik ve hijyenik epoksi zemin kaplama. 10 yıl garantili teslimat.',
-  keywords: ['otel epoksi zemin antalya', 'antalya otel tadilat zemin', 'lobi metalik epoksi antalya']
+  keywords: ['otel epoksi zemin antalya', 'antalya otel tadilat zemin', 'lobi metalik epoksi antalya'],
+  alternates: {
+    canonical: 'https://www.antalyaepoksizemin.com.tr/otel-epoksi-zemin',
+  },
 };
 
 export default function OtelEpoksiPage() {

@@ -6,9 +6,13 @@ export const metadata: Metadata = {
   title: 'Epoksi Zemin Kaplama Antalya | Nova Epoksi',
   description: 'Antalya epoksi zemin kaplama, fabrika zemin kaplamaları, garaj epoksi ve otopark epoksi çözümleri. 10 yıl garantili teslimat.',
   keywords: ['epoksi zemin kaplama antalya', 'antalya epoksi', 'garaj epoksi antalya', 'fabrika epoksi antalya'],
+  alternates: {
+    canonical: 'https://www.antalyaepoksizemin.com.tr/antalya-epoksi-zemin-kaplama',
+  },
   openGraph: {
     title: 'Epoksi Zemin Kaplama Antalya | Nova Epoksi',
     description: 'Antalya\'nın Profesyonel Epoksi Zemin Çözümleri. Ücretsiz Keşif Alın.',
+    url: 'https://www.antalyaepoksizemin.com.tr/antalya-epoksi-zemin-kaplama',
     type: 'website'
   }
 };
@@ -24,7 +28,7 @@ export default function AntalyaSEOPage() {
             '@context': 'https://schema.org',
             '@type': 'LocalBusiness',
             name: 'Nova Epoksi Zemin Kaplama Antalya',
-            image: 'https://nova-epoksi.vercel.app/images/hero-epoksi.jpg',
+            image: 'https://www.antalyaepoksizemin.com.tr/images/real-factory.jpg',
             telephone: '+905070871789',
             address: {
               '@type': 'PostalAddress',

@@ -6,7 +6,10 @@ import TrustBadges from '../../components/TrustBadges';
 export const metadata: Metadata = {
   title: 'Self Leveling Epoksi Antalya | Pürüzsüz & Hijyenik Zemin Kaplama',
   description: 'Antalya self leveling epoksi zemin kaplama. Hastane, gıda fabrikası, otel ve restoranlar için pürüzsüz eksiz zemin. 10 yıl garantili.',
-  keywords: ['self leveling epoksi antalya', 'pürüzsüz epoksi zemin antalya', 'hijyenik epoksi zemin']
+  keywords: ['self leveling epoksi antalya', 'pürüzsüz epoksi zemin antalya', 'hijyenik epoksi zemin'],
+  alternates: {
+    canonical: 'https://www.antalyaepoksizemin.com.tr/self-leveling-epoksi',
+  },
 };
 
 export default function SelfLevelingEpoksiPage() {

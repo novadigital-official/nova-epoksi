@@ -37,6 +37,14 @@ export default function TeklifHesaplayici() {
 
   const handleWhatsAppRedirect = (e: React.FormEvent) => {
     e.preventDefault();
+    const w = window as Window & { gtag?: (...args: unknown[]) => void };
+    w.gtag?.('event', 'generate_lead', {
+      conversion_type: 'whatsapp_calculator',
+      lead_category: 'Epoksi Hesaplayıcı',
+      facility_type: selectedFacility.name,
+      value: minBudget,
+      currency: 'TRY',
+    });
     const waText = encodeURIComponent(
       `*ANTALYA EPOKSİ ZEMİN KEŞİF TALEBİ*\n` +
       `• Yetkili: ${name || 'Belirtilmedi'}\n` +

@@ -3,7 +3,10 @@ import { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Antalya Epoksi Zemin Blog & Rehber | Nova Epoksi',
   description: 'Antalya epoksi zemin m² fiyatları 2026, fabrika zemin kaplama dayanıklılık rehberi ve otopark epoksi maliyet analizleri.',
-  keywords: ['antalya epoksi zemin m2 fiyatları 2026', 'fabrika zemini kaplama', 'epoksi mi beton parlatma mı']
+  keywords: ['antalya epoksi zemin m2 fiyatları 2026', 'fabrika zemini kaplama', 'epoksi mi beton parlatma mı'],
+  alternates: {
+    canonical: 'https://www.antalyaepoksizemin.com.tr/blog',
+  },
 };
 
 const BLOG_ARTICLES = [

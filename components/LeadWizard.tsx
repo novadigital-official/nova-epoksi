@@ -104,8 +104,32 @@ export default function LeadWizard({ defaultSource = 'GOOGLE_ADS' }: { defaultSo
       return;
     }
 
+    // Construct WhatsApp URL synchronously on user gesture so iOS Safari never blocks it
+    const companyWaText = encodeURIComponent(
+      `🔥 *YENİ EPOKSİ KEŞİF TALEBİ (ANTALYA)* 🔥\n\n` +
+      `• *İsim:* ${name}\n` +
+      `• *Telefon:* ${phone}\n` +
+      `• *Mekan Tipi:* ${selectedService}\n` +
+      `• *Alan:* ${selectedSqM} m²\n` +
+      `• *Lokasyon:* Antalya / ${selectedLocation}\n` +
+      `• *Kaynak:* ${defaultSource}\n\n` +
+      `⚡ Ekibimiz 15 dakika içinde arama yapacaktır.`
+    );
+    const whatsappUrl = `https://wa.me/905070871789?text=${companyWaText}`;
+
+    const w = window as Window & { gtag?: (...args: unknown[]) => void };
+    w.gtag?.('event', 'generate_lead', {
+      conversion_type: 'whatsapp_lead_wizard',
+      lead_category: 'Epoksi Keşif',
+      service_type: selectedService,
+      currency: 'TRY',
+    });
+
+    window.open(whatsappUrl, '_blank');
+    setIsSubmitted(true);
+
     startTransition(async () => {
-      const result = await submitAntalyaLeadAction({
+      await submitAntalyaLeadAction({
         name,
         phone,
         serviceType: selectedService,
@@ -113,17 +137,6 @@ export default function LeadWizard({ defaultSource = 'GOOGLE_ADS' }: { defaultSo
         location: selectedLocation,
         source: defaultSource as any
       });
-
-      if (result.success) {
-        setIsSubmitted(true);
-        if (result.whatsappUrl) {
-          setTimeout(() => {
-            window.open(result.whatsappUrl, '_blank');
-          }, 400);
-        }
-      } else {
-        setErrorMsg(result.message || 'Bir hata oluştu.');
-      }
     });
   };
 

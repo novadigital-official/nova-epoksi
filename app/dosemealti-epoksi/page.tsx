@@ -6,7 +6,10 @@ import TrustBadges from '../../components/TrustBadges';
 export const metadata: Metadata = {
   title: 'Döşemealtı Epoksi Zemin Kaplama & OSB Fabrika Zemini | Nova Epoksi',
   description: 'Döşemealtı OSB ve Antalya Döşemealtı fabrika, depo ve garaj epoksi zemin kaplama. 10 yıl garantili teslimat.',
-  keywords: ['döşemealtı epoksi', 'döşemealtı osb fabrika zemin kaplama', 'antalya döşemealtı epoksi']
+  keywords: ['döşemealtı epoksi', 'döşemealtı osb fabrika zemin kaplama', 'antalya döşemealtı epoksi'],
+  alternates: {
+    canonical: 'https://www.antalyaepoksizemin.com.tr/dosemealti-epoksi',
+  },
 };
 
 export default function DosemealtiEpoksiPage() {
