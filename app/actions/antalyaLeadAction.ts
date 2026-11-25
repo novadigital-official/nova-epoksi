@@ -7,6 +7,7 @@
 
 import { z } from 'zod';
 import { prisma } from '../../lib/prisma';
+import { dispatchLeadNotification } from '../../lib/leadMailer';
 
 export const antalyaLeadSchema = z.object({
   name: z.string().min(2, 'Ad soyad zorunludur.'),
@@ -44,6 +45,21 @@ export async function submitAntalyaLeadAction(data: AntalyaLeadInput) {
     } catch (err) {
       console.warn('Database fallback active:', err);
     }
+
+    await dispatchLeadNotification({
+      site: 'antalyaepoksizemin.com.tr',
+      subject: `🔥 [ANTALYA EPOKSİ KEŞİF] ${validated.name} - ${validated.location} (${validated.phone})`,
+      fields: {
+        'Ad Soyad': validated.name,
+        'Telefon': validated.phone,
+        'Firma': validated.company || '-',
+        'Mekan Tipi': validated.serviceType,
+        'Alan': `${validated.squareMeters} m²`,
+        'Lokasyon': `Antalya / ${validated.location}`,
+        'Kaynak': validated.source,
+        'Not': validated.message || '-'
+      }
+    });
 
     // 2. Firmaya Anında WhatsApp Lead Mesajı
     const companyWaText = encodeURIComponent(

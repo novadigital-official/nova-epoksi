@@ -56,6 +56,19 @@ export default function TeklifHesaplayici() {
       `• Tahmini Bütçe: ${formatTL(minBudget)} TL - ${formatTL(maxBudget)} TL\n\n` +
       `Yerinde ücretsiz keşif randevusu talep ediyorum.`
     );
+    fetch('/api/lead', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        name,
+        phone,
+        location,
+        facility: selectedFacility.name,
+        squareMeters,
+        condition: selectedCondition.name,
+        budgetRange: `${formatTL(minBudget)} TL - ${formatTL(maxBudget)} TL`,
+      }),
+    }).catch(() => {});
     window.open(`https://wa.me/905070871789?text=${waText}`, '_blank');
   };
 

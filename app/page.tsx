@@ -352,11 +352,17 @@ export default function AntalyaEpoksiMasterSalesPage() {
             </div>
           </div>
           
-          <div className="flex flex-wrap justify-center md:justify-start gap-4 font-semibold text-slate-300 text-xs">
-            <a href="/blog" className="hover:text-amber-400 transition-colors">Blog & Fiyat Rehberi</a>
+          <div className="flex flex-wrap justify-center md:justify-start gap-x-5 gap-y-2.5 font-semibold text-slate-300 text-xs">
+            <a href="/dosemealti-epoksi" className="hover:text-amber-400 transition-colors">Döşemealtı OSB Epoksi</a>
+            <a href="/kepez-epoksi-zemin" className="hover:text-amber-400 transition-colors">Kepez Sanayi Epoksi</a>
+            <a href="/konyaalti-epoksi-zemin" className="hover:text-amber-400 transition-colors">Konyaaltı Otopark & Villa Epoksi</a>
+            <a href="/muratpasa-epoksi-zemin" className="hover:text-amber-400 transition-colors">Muratpaşa & Lara Hijyenik Epoksi</a>
             <a href="/antalya-fabrika-epoksi-teklif" className="hover:text-amber-400 transition-colors">Fabrika Zemin Şartnamesi</a>
+            <a href="/antalya-beton-silim" className="hover:text-amber-400 transition-colors">Antalya Beton Silim</a>
+            <a href="/antalya-poliuretan-zemin" className="hover:text-amber-400 transition-colors">Poliüretan Zemin</a>
+            <a href="/antalya-otopark-zemini" className="hover:text-amber-400 transition-colors">Otopark Zemin Kaplama</a>
             <a href="/self-leveling-epoksi" className="hover:text-amber-400 transition-colors">Self Leveling Epoksi</a>
-            <a href="/dosemealti-epoksi" className="hover:text-amber-400 transition-colors">Döşemealtı OSB Hizmetleri</a>
+            <a href="/blog" className="hover:text-amber-400 transition-colors">Blog & Fiyat Rehberi</a>
           </div>
 
           <div className="flex flex-col sm:flex-row items-center justify-between text-[11px] text-slate-500 font-mono gap-3 pt-4 border-t border-slate-900">

@@ -6,6 +6,7 @@
 
 import { z } from 'zod';
 import { prisma } from '../../lib/prisma';
+import { dispatchLeadNotification } from '../../lib/leadMailer';
 
 // Zod Server Validation Schema (XSS & Input Sanitization)
 export const leadSchema = z.object({
@@ -43,6 +44,20 @@ export async function submitLeadAction(data: LeadInput) {
     } catch (dbErr) {
       console.warn('PostgreSQL Database connection fallback simulation:', dbErr);
     }
+
+    await dispatchLeadNotification({
+      site: 'antalyaepoksizemin.com.tr',
+      subject: `🔥 [EPOKSİ BÜTÇE SİHİRBAZI] ${validatedData.fullName} - ${validatedData.areaSquareMeters} m² (${validatedData.phone})`,
+      fields: {
+        'Ad Soyad': validatedData.fullName,
+        'Telefon': validatedData.phone,
+        'Şehir': validatedData.city,
+        'Firma': validatedData.companyName || '-',
+        'Uygulama': validatedData.serviceName,
+        'Alan': `${validatedData.areaSquareMeters} m²`,
+        'Hesaplanan Bütçe': `${new Intl.NumberFormat('tr-TR').format(validatedData.calculatedBudget)} TL`
+      }
+    });
 
     // 3. Construct WhatsApp Webhook Redirect URL
     const waText = encodeURIComponent(
