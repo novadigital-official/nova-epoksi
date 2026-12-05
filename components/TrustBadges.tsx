@@ -1,7 +1,7 @@
 'use client';
 
 // ═══════════════════════════════════════════════════════════
-// ANTALYA NOVA EPOKSI — KURUMSAL GÜVENCE & MÜHENDİSLİK STANDARTLARI
+// ANTALYA NOVA EPOKSI — MÜHENDİSLİK KRİTERLERİ & SÜREÇ STANDARTLARI
 // ═══════════════════════════════════════════════════════════
 
 import React from 'react';
@@ -10,8 +10,7 @@ export default function TrustBadges() {
   return (
     <div className="w-full space-y-6">
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-        
-        {/* 1. Garanti */}
+        {/* 1. Yazılı Şartname */}
         <div className="bg-white border border-slate-200/90 p-5 rounded-2xl flex items-start gap-4 shadow-2xs hover:shadow-sm transition-all group">
           <div className="w-10 h-10 rounded-xl bg-slate-50 border border-slate-100 flex items-center justify-center text-slate-800 shrink-0 group-hover:bg-amber-50 group-hover:border-amber-200 transition-colors">
             <svg className="w-5 h-5 stroke-current fill-none stroke-2" viewBox="0 0 24 24">
@@ -20,15 +19,15 @@ export default function TrustBadges() {
           </div>
           <div className="space-y-1">
             <h4 className="text-xs sm:text-sm font-heading font-extrabold text-slate-900">
-              10 Yıl Resmi Garanti
+              Sözleşmeli Teknik Şartname
             </h4>
             <p className="text-xs text-slate-500 leading-relaxed font-normal">
-              Malzeme ve uygulama hatalarına karşı yazılı sözleşme ve kaşeli garanti belgesi.
+              Keşif sonrası katman kalınlığı (mm) ve malzeme sınıfı yazılı sözleşmeyle kayıt altına alınır.
             </p>
           </div>
         </div>
 
-        {/* 2. ISO & CE */}
+        {/* 2. EN 1504-2 */}
         <div className="bg-white border border-slate-200/90 p-5 rounded-2xl flex items-start gap-4 shadow-2xs hover:shadow-sm transition-all group">
           <div className="w-10 h-10 rounded-xl bg-slate-50 border border-slate-100 flex items-center justify-center text-slate-800 shrink-0 group-hover:bg-amber-50 group-hover:border-amber-200 transition-colors">
             <svg className="w-5 h-5 stroke-current fill-none stroke-2" viewBox="0 0 24 24">
@@ -37,10 +36,10 @@ export default function TrustBadges() {
           </div>
           <div className="space-y-1">
             <h4 className="text-xs sm:text-sm font-heading font-extrabold text-slate-900">
-              ISO 9001 & CE EN 1504-2
+              EN 1504-2 &amp; HACCP Malzeme
             </h4>
             <p className="text-xs text-slate-500 leading-relaxed font-normal">
-              Solventsiz, gıda ve ilaç sanayi HACCP hijyen şartnamelerine tam uygunluk.
+              Üretici teknik föyüne (TDS) sahip, solventsiz endüstriyel epoksi ve poliüretan reçine sistemleri.
             </p>
           </div>
         </div>
@@ -57,7 +56,7 @@ export default function TrustBadges() {
               Ağır Forklift Mukavemeti
             </h4>
             <p className="text-xs text-slate-500 leading-relaxed font-normal">
-              Titreşim, noktasal yük ve hidrolik yağlara karşı 3-5mm endüstriyel dayanım.
+              Titreşim, noktasal yük ve hidrolik yağlara karşı 2.5–6 mm aralığında projelendirilmiş katmanlar.
             </p>
           </div>
         </div>
@@ -72,14 +71,13 @@ export default function TrustBadges() {
           </div>
           <div className="space-y-1">
             <h4 className="text-xs sm:text-sm font-heading font-extrabold text-slate-900">
-              Aynı Gün Ücretsiz Keşif
+              Yerinde Nem &amp; Metraj Analizi
             </h4>
             <p className="text-xs text-slate-500 leading-relaxed font-normal">
-              Antalya OSB ve tüm ilçelerde yerinde lazerli nem analizi ve metraj çalışması.
+              Antalya OSB ve çevre ilçelerde yetkili uygulama çözüm ortaklarıyla ön keşif koordinasyonu.
             </p>
           </div>
         </div>
-
       </div>
     </div>
   );

@@ -88,16 +88,15 @@ const jsonLd = {
       'image': 'https://www.antalyaepoksizemin.com.tr/images/real-factory.jpg',
       'address': {
         '@type': 'PostalAddress',
-        'streetAddress': 'Kültür Mahallesi 3856 Sokak',
-        'addressLocality': 'Kepez',
+        'addressLocality': 'Antalya',
         'addressRegion': 'Antalya',
-        'postalCode': '07090',
+        'postalCode': '07000',
         'addressCountry': 'TR'
       },
       'geo': {
         '@type': 'GeoCoordinates',
-        'latitude': 36.9081,
-        'longitude': 30.6558
+        'latitude': 36.9854,
+        'longitude': 30.6331
       },
       'openingHoursSpecification': {
         '@type': 'OpeningHoursSpecification',
@@ -105,12 +104,19 @@ const jsonLd = {
         'opens': '08:00',
         'closes': '19:00'
       },
-      'areaServed': ['Antalya', 'Döşemealtı OSB', 'Kepez', 'Muratpaşa', 'Konyaaltı', 'Manavgat', 'Alanya'],
-      'parentOrganization': {
-        '@type': 'Organization',
-        'name': 'NOVA GLOBAL',
-        'legalName': 'NOVA GLOBAL BİLİŞİM TURİZM ORGANİZASYON DANIŞMANLIK VE LİMİTED ŞİRKETİ'
-      }
+      'areaServed': [
+        'Antalya Organize Sanayi Bölgesi (AOSB)',
+        'Döşemealtı',
+        'Kepez',
+        'Muratpaşa',
+        'Konyaaltı',
+        'Aksu',
+        'Serik',
+        'Manavgat',
+        'Alanya',
+        'Isparta OSB',
+        'Burdur OSB'
+      ]
     },
     {
       '@type': 'Service',

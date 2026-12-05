@@ -7,6 +7,7 @@ import EpoksiTeknikSurec from '../components/EpoksiTeknikSurec';
 import BitirdigimizIsler from '../components/BitirdigimizIsler';
 import FiyatStratejisi2026 from '../components/FiyatStratejisi2026';
 import FAQSection from '../components/FAQSection';
+import LegalFooterLinks from '../components/LegalFooterLinks';
 
 
 export default function AntalyaEpoksiMasterSalesPage() {
@@ -21,9 +22,9 @@ export default function AntalyaEpoksiMasterSalesPage() {
             <span>Organize Sanayi, Fabrika ve Ticari Tesisler İçin Zemin Mühendisliği</span>
           </div>
           <div className="hidden sm:flex items-center gap-4 text-slate-400">
-            <span>ISO 9001 & CE Sertifikalı</span>
+            <span>EN 1504-2 &amp; DIN 51130 Standartlı Sistemler</span>
             <span>•</span>
-            <span>10 Yıl Sistem Garantisi</span>
+            <span>Sözleşmeli Keşif Koordinasyonu</span>
             <span>•</span>
             <span className="text-slate-200 font-semibold">0507 087 17 89</span>
           </div>
@@ -67,7 +68,7 @@ export default function AntalyaEpoksiMasterSalesPage() {
                 <svg className="w-4 h-4 stroke-current text-amber-600 fill-none stroke-2 shrink-0" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
                 </svg>
-                <span className="truncate">10 Yıl Mukavemet</span>
+                <span className="truncate">Yüksek Mekanik Dayanım</span>
               </div>
               <div className="flex items-center gap-2.5 bg-white border border-slate-200/90 p-3.5 rounded-2xl shadow-2xs">
                 <svg className="w-4 h-4 stroke-current text-amber-600 fill-none stroke-2 shrink-0" viewBox="0 0 24 24">
@@ -111,42 +112,42 @@ export default function AntalyaEpoksiMasterSalesPage() {
         </div>
       </section>
 
-      {/* 4. 3-KOLONLU ENDÜSTRİYEL DASHBOARD METRİK BLOĞU */}
+      {/* 4. 3-KOLONLU ENDÜSTRİYEL MÜHENDİSLİK KRİTERLERİ BLOĞU */}
       <section className="py-6 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-5">
           <div className="metric-dash-card">
-            <div className="font-mono text-3xl sm:text-4xl font-extrabold text-slate-900 mb-1">
-              50+
+            <div className="font-mono text-2xl sm:text-3xl font-extrabold text-slate-900 mb-1">
+              EN 1504-2
             </div>
             <div className="text-xs font-heading font-bold text-slate-900 uppercase tracking-wider">
-              Tamamlanan Endüstriyel Tesis
+              Endüstriyel Reçine Standardı
             </div>
             <div className="text-xs text-slate-500 font-normal mt-1">
-              Döşemealtı OSB, Kepez & Muratpaşa Sahası
+              Beton koruma ve yüksek yapışma aderansı şartnamesi
             </div>
           </div>
 
           <div className="metric-dash-card">
-            <div className="font-mono text-3xl sm:text-4xl font-extrabold text-slate-900 mb-1">
-              15.000+ <span className="text-base font-medium text-slate-400">m²</span>
+            <div className="font-mono text-2xl sm:text-3xl font-extrabold text-slate-900 mb-1">
+              &lt; %4 <span className="text-base font-medium text-slate-400">Nem</span>
             </div>
             <div className="text-xs font-heading font-bold text-slate-900 uppercase tracking-wider">
-              Toplam Kaplanan Saha Betonu
+              Lazerli Zemin Kabul Kriteri
             </div>
             <div className="text-xs text-slate-500 font-normal mt-1">
-              Ağır sanayi, lojistik depo ve otoparklar
+              Üstü ölçümlerde negatif su bariyerli epoksi astar zorunluluğu
             </div>
           </div>
 
           <div className="metric-dash-card">
-            <div className="font-mono text-3xl sm:text-4xl font-extrabold text-slate-900 mb-1">
-              %98.4
+            <div className="font-mono text-2xl sm:text-3xl font-extrabold text-slate-900 mb-1">
+              R10 – R12
             </div>
             <div className="text-xs font-heading font-bold text-slate-900 uppercase tracking-wider">
-              Şartnameye Uygunluk Oranı
+              DIN 51130 Kaymazlık Sınıfı
             </div>
             <div className="text-xs text-slate-500 font-normal mt-1">
-              Sözleşmeli metrekare ve teslim garantisi
+              Otopark rampaları ve ıslak üretim holleri için iş güvenliği uyumu
             </div>
           </div>
         </div>
@@ -196,25 +197,25 @@ export default function AntalyaEpoksiMasterSalesPage() {
                 <svg className="w-4 h-4 stroke-current text-amber-600 fill-none stroke-2 shrink-0 mt-0.5" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
                 </svg>
-                <span>Lazerli nem ölçümü ve elmas silim ile zemin hazırlığı (Kabarma riski %0)</span>
+                <span>Lazerli nem ölçümü ve elmas silim ile zemin hazırlığı (Yüksek aderans ve nem bariyeri koruması)</span>
               </li>
               <li className="flex items-start gap-2.5">
                 <svg className="w-4 h-4 stroke-current text-amber-600 fill-none stroke-2 shrink-0 mt-0.5" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
                 </svg>
-                <span>Yazılı sabit fiyat sözleşmesi (Süreçte sürpriz ek ücret talep edilmez)</span>
+                <span>Keşif sonrası yazılı sabit fiyat sözleşmesi (Yetkili uygulayıcı partner güvencesi)</span>
               </li>
               <li className="flex items-start gap-2.5">
                 <svg className="w-4 h-4 stroke-current text-amber-600 fill-none stroke-2 shrink-0 mt-0.5" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
                 </svg>
-                <span>ISO & CE belgeli solventli/solventsiz saf epoksi kimyasalları</span>
+                <span>Üretici teknik föylü (TDS) solventsiz saf epoksi ve poliüretan reçineler</span>
               </li>
               <li className="flex items-start gap-2.5">
                 <svg className="w-4 h-4 stroke-current text-amber-600 fill-none stroke-2 shrink-0 mt-0.5" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
                 </svg>
-                <span>10 yıl sistem mukavemeti ve yazılı firma garantisi</span>
+                <span>Uygulama sonrası yazılı şartname uygunluk ve işçilik garantisi</span>
               </li>
             </ul>
           </div>
@@ -268,50 +269,47 @@ export default function AntalyaEpoksiMasterSalesPage() {
         <TeklifHesaplayici />
       </section>
 
-      {/* 11. GERÇEK MÜŞTERİ DEĞERLENDİRMELERİ */}
+      {/* 11. SEKTÖREL TEKNİK UYGULAMA ŞARTNAMELERİ */}
       <section className="py-12 sm:py-16 bg-white border-t border-slate-200/90">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           <div className="text-center max-w-3xl mx-auto space-y-2">
             <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs font-heading font-semibold bg-slate-100 text-slate-700 uppercase tracking-wider">
-              <span>Doğrulanmış Saha Referansları</span>
+              <span>Tesis Bazlı Teknik Şartnameler</span>
             </div>
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-heading font-extrabold text-slate-900 tracking-tight">
-              Saha Müşterilerimizin Yorumları
+              Antalya Sahasında En Sık Uygulanan 3 Mühendislik Reçetesi
             </h2>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5 max-w-6xl mx-auto">
             <div className="bg-slate-50 border border-slate-200 p-6 rounded-3xl space-y-3">
-              <div className="text-amber-600 font-bold text-xs">5.0 / 5.0 — Onaylı Proje</div>
-              <p className="text-xs sm:text-sm text-slate-700 leading-relaxed font-normal">
-                "Döşemealtı OSB'deki 3.500 m² depomuzun zeminini 4 günde teslim ettiler. Forklift trafiğinde tek bir çizik dahi oluşmadı. Sözleşmeli ve çok temiz çalıştılar."
+              <div className="text-amber-700 font-mono font-bold text-xs">3.0 – 4.0 mm MULTILAYER</div>
+              <h3 className="font-heading font-extrabold text-sm text-slate-900">
+                Döşemealtı OSB &amp; Ağır Forklift Holleri
+              </h3>
+              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
+                Elmas silim hazırlığı + epoksi nem bariyer astar + silis/kuvars kum dolgulu ara kat + yüksek aşınma dayanımlı tekstürlü son kat. 3–5 ton forklift trafiğine uygun projelendirme.
               </p>
-              <div className="pt-2 border-t border-slate-200/80">
-                <div className="font-heading font-bold text-xs text-slate-900">Mustafa K.</div>
-                <div className="text-[11px] text-slate-500 font-mono">Döşemealtı OSB — Lojistik Müdürü</div>
-              </div>
             </div>
 
             <div className="bg-slate-50 border border-slate-200 p-6 rounded-3xl space-y-3">
-              <div className="text-amber-600 font-bold text-xs">5.0 / 5.0 — Onaylı Proje</div>
-              <p className="text-xs sm:text-sm text-slate-700 leading-relaxed font-normal">
-                "Oto servisimiz için kimyasala ve yağa dayanıklı multilayer epoksi yaptırdık. Akşam dökülen hidrolik sabah iz bırakmadan siliniyor. Harika işçilik."
+              <div className="text-amber-700 font-mono font-bold text-xs">DIN 51130 R10 – R12 KAYMAZ</div>
+              <h3 className="font-heading font-extrabold text-sm text-slate-900">
+                Site, AVM &amp; Rezidans Kapalı Otoparkları
+              </h3>
+              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
+                Tozumayı önleyen portakal kabuğu tekstürlü epoksi, kaymaz rampa kuvars serpmesi, gün ışığı gören rampalarda UV dayanımlı alifatik poliüretan son kat ve trafik çizgileri.
               </p>
-              <div className="pt-2 border-t border-slate-200/80">
-                <div className="font-heading font-bold text-xs text-slate-900">Serkan Y.</div>
-                <div className="text-[11px] text-slate-500 font-mono">Kepez Sanayi — Servis Sahibi</div>
-              </div>
             </div>
 
             <div className="bg-slate-50 border border-slate-200 p-6 rounded-3xl space-y-3">
-              <div className="text-amber-600 font-bold text-xs">5.0 / 5.0 — Onaylı Proje</div>
-              <p className="text-xs sm:text-sm text-slate-700 leading-relaxed font-normal">
-                "Lara'daki otel lobimiz için metalik epoksi tercih ettik. Mermerden çok daha dayanıklı ve lüks durdu. Keşif ve uygulama ekibi çok titizdi."
+              <div className="text-amber-700 font-mono font-bold text-xs">4.0 – 6.0 mm HACCP POLİÜRETAN</div>
+              <h3 className="font-heading font-extrabold text-sm text-slate-900">
+                Otel Mutfakları, Soğuk Hava &amp; Gıda Tesisleri
+              </h3>
+              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
+                -25°C soğuk odalardan +100°C basınçlı sıcak su yıkamasına kadar termal şoka dayanıklı, derzsiz antibakteriyel poliüretan beton sistemleri.
               </p>
-              <div className="pt-2 border-t border-slate-200/80">
-                <div className="font-heading font-bold text-xs text-slate-900">Engin B.</div>
-                <div className="text-[11px] text-slate-500 font-mono">Muratpaşa / Lara — Tesis Müdürü</div>
-              </div>
             </div>
           </div>
         </div>
@@ -353,6 +351,8 @@ export default function AntalyaEpoksiMasterSalesPage() {
           </div>
           
           <div className="flex flex-wrap justify-center md:justify-start gap-x-5 gap-y-2.5 font-semibold text-slate-300 text-xs">
+            <a href="/antalya-epoksi-zemin-kaplama" className="hover:text-amber-400 transition-colors">Antalya Epoksi Zemin</a>
+            <a href="/fabrika-epoksi-kaplama" className="hover:text-amber-400 transition-colors">Fabrika Epoksi Kaplama</a>
             <a href="/dosemealti-epoksi" className="hover:text-amber-400 transition-colors">Döşemealtı OSB Epoksi</a>
             <a href="/kepez-epoksi-zemin" className="hover:text-amber-400 transition-colors">Kepez Sanayi Epoksi</a>
             <a href="/konyaalti-epoksi-zemin" className="hover:text-amber-400 transition-colors">Konyaaltı Otopark & Villa Epoksi</a>
@@ -361,20 +361,15 @@ export default function AntalyaEpoksiMasterSalesPage() {
             <a href="/antalya-beton-silim" className="hover:text-amber-400 transition-colors">Antalya Beton Silim</a>
             <a href="/antalya-poliuretan-zemin" className="hover:text-amber-400 transition-colors">Poliüretan Zemin</a>
             <a href="/antalya-otopark-zemini" className="hover:text-amber-400 transition-colors">Otopark Zemin Kaplama</a>
+            <a href="/otel-epoksi-zemin" className="hover:text-amber-400 transition-colors">Otel & Mutfak Epoksi</a>
+            <a href="/garaj-epoksi-kaplama" className="hover:text-amber-400 transition-colors">Villa Garaj Epoksi</a>
             <a href="/self-leveling-epoksi" className="hover:text-amber-400 transition-colors">Self Leveling Epoksi</a>
-            <a href="/blog" className="hover:text-amber-400 transition-colors">Blog & Fiyat Rehberi</a>
+            <a href="/blog" className="hover:text-amber-400 transition-colors">Teknik Rehber & m² Fiyatları</a>
           </div>
 
           <div className="flex flex-col sm:flex-row items-center justify-between text-[11px] text-slate-500 font-mono gap-3 pt-4 border-t border-slate-900">
-            <span>© 2026 Nova Epoksi Zemin Çözümleri. NOVA GLOBAL bünyesinde. NOVA GLOBAL BİLİŞİM TURİZM ORGANİZASYON DANIŞMANLIK VE LTD. ŞTİ.</span>
-            <div className="flex gap-4">
-              <span>Gizlilik Politikası</span>
-              <span>KVKK Aydınlatma Metni</span>
-              <span>Çerez Politikası</span>
-              <a href="/admin/dashboard" className="text-slate-400 hover:text-slate-200 font-semibold">
-                Yönetici Paneli
-              </a>
-            </div>
+            <span>© 2026 Nova Epoksi — Endüstriyel Zemin Keşif &amp; Şartname Koordinasyon Platformu</span>
+            <LegalFooterLinks />
           </div>
         </div>
       </footer>
