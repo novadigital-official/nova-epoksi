@@ -26,8 +26,8 @@ const jetbrains = JetBrains_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.antalyaepoksizemin.com.tr'),
-  title: 'Antalya Epoksi & Zemin Sistemleri | Beton Silim, Poliüretan, Otopark Kaplama — Nova Zemin',
-  description: 'Antalya OSB ve tüm ilçelerde fabrika, otopark, depo ve oteller için garantili epoksi zemin kaplama, beton silim ve parlatma, poliüretan hijyenik zemin sistemleri. Ücretsiz yerinde lazerli keşif.',
+  title: 'Antalya Epoksi Zemin Kaplama | Garantili Uygulama — Nova',
+  description: 'Antalya OSB ve tüm ilçelerde fabrika, depo ve otoparklar için garantili epoksi zemin kaplama, beton silim ve poliüretan. Ücretsiz lazerli keşif.',
   alternates: {
     canonical: 'https://www.antalyaepoksizemin.com.tr',
   },
