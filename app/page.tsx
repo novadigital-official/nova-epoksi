@@ -15,127 +15,132 @@ export default function AntalyaEpoksiMasterSalesPage() {
     <main className="min-h-screen bg-[#F8FAFC] text-slate-900 font-sans selection:bg-amber-500 selection:text-slate-950 relative overflow-x-hidden w-full max-w-full">
       
       {/* 1. KURUMSAL ÜST BİLGİLENDİRME BARI */}
-      <div className="bg-[#0B1120] text-slate-300 py-2 px-4 text-xs font-mono border-b border-slate-800">
+      <div className="bg-[#070B14] text-slate-300 py-2 px-4 text-xs border-b border-slate-800/80">
         <div className="max-w-7xl mx-auto flex items-center justify-between gap-4 flex-wrap">
-          <div className="flex items-center gap-2">
-            <span className="text-amber-400 font-bold">ANTALYA GENELİ:</span>
-            <span>Organize Sanayi, Fabrika ve Ticari Tesisler İçin Zemin Mühendisliği</span>
+          <div className="flex items-center gap-2.5">
+            <span className="inline-block w-1.5 h-1.5 rounded-full bg-amber-400" />
+            <span className="text-amber-400 font-bold tracking-wide">ANTALYA GENELİ</span>
+            <span className="text-slate-300">Fabrika, Otopark, Mağaza, Garaj &amp; Otel Zemin Uygulamaları</span>
           </div>
-          <div className="hidden sm:flex items-center gap-4 text-slate-400">
-            <span>EN 1504-2 &amp; DIN 51130 Standartlı Sistemler</span>
+          <div className="hidden sm:flex items-center gap-4 text-slate-400 font-mono text-[11px]">
+            <span>Ücretsiz Yerinde Nem Ölçümü</span>
             <span>•</span>
-            <span>Sözleşmeli Keşif Koordinasyonu</span>
+            <span>Yazılı Sabit Fiyat Sözleşmesi</span>
             <span>•</span>
-            <span className="text-slate-200 font-semibold">0507 087 17 89</span>
+            <a href="tel:05070871789" className="text-white font-semibold hover:text-amber-400 transition-colors">0507 087 17 89</a>
           </div>
         </div>
       </div>
 
-      {/* 2. INDUSTRIAL NAVBAR */}
+      {/* 2. STICKY ARCHITECTURAL NAVBAR (NO OVERLAP) */}
       <Navbar />
 
-      {/* 3. HERO SECTION — PRESTİJLİ & KURUMSAL B2B GİRİŞ ALANI */}
-      <section id="kesif" className="pt-20 sm:pt-24 pb-12 sm:pb-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-          
-          <div className="lg:col-span-7 space-y-6">
-            
-            {/* AUTHORITY TAG */}
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white border border-slate-200 text-xs font-semibold text-slate-700 shadow-2xs">
-              <span className="w-2 h-2 rounded-full bg-amber-500" />
-              <span>Antalya Endüstriyel Zemin Sistemleri</span>
-            </div>
-            
-            {/* MASSIVE IMPACTFUL H1 HEADLINE */}
-            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-heading font-extrabold text-slate-900 leading-[1.12] tracking-tight">
-              Fabrika, Depo ve Tesisler İçin <span className="text-amber-600">Yüksek Mukavemetli</span> Epoksi Zemin Çözümleri
-            </h1>
-            
-            {/* SUBTITLE */}
-            <p className="text-slate-600 text-sm sm:text-base md:text-lg font-normal leading-relaxed max-w-2xl">
-              Antalya OSB ve ticari işletmeler için lazerli nem analizi, elmas silim zemin hazırlığı ve ağır forklift dayanımlı çok katmanlı epoksi uygulamaları. <strong className="text-slate-900 font-semibold">200 TL/m²'den başlayan sözleşmeli fiyatlar.</strong>
-            </p>
+      {/* 3. HERO SECTION — HEM SANAYİ HEM GENEL KİTLE İÇİN NET GİRİŞ */}
+      <section id="kesif" className="relative pt-12 sm:pt-16 pb-14 sm:pb-20 bg-[radial-gradient(ellipse_75%_55%_at_85%_10%,rgba(245,158,11,0.10)_0%,transparent_65%),linear-gradient(180deg,#FAF9F6_0%,#F1F5F9_100%)] border-b border-slate-200/80">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
 
-            {/* 4 SPECIFICATION CARDS (2x2 GRID) */}
-            <div className="grid grid-cols-2 gap-3 text-xs sm:text-sm font-semibold text-slate-800">
-              <div className="flex items-center gap-2.5 bg-white border border-slate-200/90 p-3.5 rounded-2xl shadow-2xs">
-                <svg className="w-4 h-4 stroke-current text-amber-600 fill-none stroke-2 shrink-0" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
-                </svg>
-                <span className="truncate">Lazerli Nem Analizi</span>
+            <div className="lg:col-span-7 space-y-6">
+
+              {/* EDITORIAL EYEBROW */}
+              <div className="inline-flex items-center gap-3">
+                <span className="h-px w-7 bg-amber-600" aria-hidden="true" />
+                <span className="text-[11px] font-bold tracking-[0.16em] text-amber-700 uppercase">
+                  Antalya Epoksi, Beton Silim &amp; Poliüretan
+                </span>
               </div>
-              <div className="flex items-center gap-2.5 bg-white border border-slate-200/90 p-3.5 rounded-2xl shadow-2xs">
-                <svg className="w-4 h-4 stroke-current text-amber-600 fill-none stroke-2 shrink-0" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
-                </svg>
-                <span className="truncate">Yüksek Mekanik Dayanım</span>
+
+              {/* CLEAR, HIGH-TRUST H1 */}
+              <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[3.35rem] font-heading font-extrabold text-slate-900 leading-[1.1] tracking-tight [text-wrap:balance]">
+                Fabrika, Otopark ve İş Yerleri İçin <span className="text-amber-600">Uzun Ömürlü</span> Epoksi Zemin Kaplama
+              </h1>
+
+              {/* PLAIN-LANGUAGE SUBTITLE FOR BOTH HOMEOWNERS & B2B */}
+              <p className="text-slate-600 text-sm sm:text-base md:text-[17px] font-normal leading-relaxed max-w-2xl">
+                İster Antalya OSB'de fabrika ve depo, ister site otoparkı, dükkan veya villa garajı — uygulama öncesi beton nemini ölçüyor, elmas silimle zemini hazırlıyor ve soyulmayan, tozumayan, kolay temizlenen zeminler teslim ediyoruz. <strong className="text-slate-900 font-semibold">200 TL/m²'den başlayan yazılı sabit fiyatlar.</strong>
+              </p>
+
+              {/* 4 BENEFIT CARDS */}
+              <div className="grid grid-cols-2 gap-3 text-xs sm:text-sm font-semibold text-slate-800 max-w-2xl">
+                <div className="flex items-center gap-2.5 bg-white/90 border border-slate-200/90 p-3.5 rounded-2xl shadow-xs">
+                  <svg className="w-4 h-4 stroke-current text-amber-600 fill-none stroke-2 shrink-0" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+                  </svg>
+                  <span className="truncate">Ücretsiz Keşif &amp; Nem Ölçümü</span>
+                </div>
+                <div className="flex items-center gap-2.5 bg-white/90 border border-slate-200/90 p-3.5 rounded-2xl shadow-xs">
+                  <svg className="w-4 h-4 stroke-current text-amber-600 fill-none stroke-2 shrink-0" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+                  </svg>
+                  <span className="truncate">Kabarmayan, Tozumayan Zemin</span>
+                </div>
+                <div className="flex items-center gap-2.5 bg-white/90 border border-slate-200/90 p-3.5 rounded-2xl shadow-xs">
+                  <svg className="w-4 h-4 stroke-current text-amber-600 fill-none stroke-2 shrink-0" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+                  </svg>
+                  <span className="truncate">Araç, Forklift &amp; Kimyasal Direnci</span>
+                </div>
+                <div className="flex items-center gap-2.5 bg-white/90 border border-slate-200/90 p-3.5 rounded-2xl shadow-xs">
+                  <svg className="w-4 h-4 stroke-current text-amber-600 fill-none stroke-2 shrink-0" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+                  </svg>
+                  <span className="truncate">Yazılı Sabit Fiyat &amp; Garanti</span>
+                </div>
               </div>
-              <div className="flex items-center gap-2.5 bg-white border border-slate-200/90 p-3.5 rounded-2xl shadow-2xs">
-                <svg className="w-4 h-4 stroke-current text-amber-600 fill-none stroke-2 shrink-0" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
-                </svg>
-                <span className="truncate">Forklift & Asit Direnci</span>
+
+              {/* HERO CTA BUTTONS */}
+              <div className="flex flex-col sm:flex-row gap-3 pt-1">
+                <a
+                  href="https://wa.me/905070871789?text=Merhaba,%20Antalya%20epoksi%20zemin%20fiyat%20teklifi%20ve%20ücretsiz%20keşif%20istiyorum."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="bg-amber-500 hover:bg-amber-600 text-slate-950 font-heading font-bold px-7 py-3.5 min-h-[50px] rounded-2xl text-xs sm:text-sm tracking-wide flex items-center justify-center gap-2 shadow-md shadow-amber-500/20 cursor-pointer transition-all hover:-translate-y-0.5"
+                >
+                  <span>WhatsApp'tan Ücretsiz Keşif İste</span>
+                </a>
+                <a
+                  href="tel:05070871789"
+                  className="bg-slate-900 hover:bg-slate-800 text-white font-heading font-semibold px-6 py-3.5 min-h-[50px] rounded-2xl text-xs sm:text-sm font-mono tracking-wide flex items-center justify-center gap-2 transition-all shadow-sm hover:-translate-y-0.5"
+                >
+                  <span>0507 087 17 89</span>
+                </a>
               </div>
-              <div className="flex items-center gap-2.5 bg-white border border-slate-200/90 p-3.5 rounded-2xl shadow-2xs">
-                <svg className="w-4 h-4 stroke-current text-amber-600 fill-none stroke-2 shrink-0" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
-                </svg>
-                <span className="truncate">Sabit Fiyat Sözleşmesi</span>
-              </div>
+
             </div>
 
-            {/* HERO CTA BUTTONS */}
-            <div className="flex flex-col sm:flex-row gap-3 pt-1">
-              <a
-                href="https://wa.me/905070871789?text=Merhaba,%20Antalya%20epoksi%20zemin%20şartnamesi%20ve%20ücretsiz%20keşif%20istiyorum."
-                target="_blank"
-                rel="noopener noreferrer"
-                className="bg-amber-500 hover:bg-amber-600 text-slate-950 font-heading font-bold px-7 py-3.5 min-h-[50px] rounded-2xl text-xs sm:text-sm uppercase tracking-wider flex items-center justify-center gap-2 shadow-sm cursor-pointer transition-all hover:scale-102 active:scale-98"
-              >
-                <span>Ücretsiz Keşif Randevusu Al</span>
-              </a>
-              <a
-                href="tel:05070871789"
-                className="bg-slate-900 hover:bg-slate-800 text-white font-heading font-semibold px-6 py-3.5 min-h-[50px] rounded-2xl text-xs sm:text-sm uppercase tracking-wider flex items-center justify-center gap-2 transition-all shadow-sm"
-              >
-                <span>0507 087 17 89</span>
-              </a>
+            {/* RIGHT: MODERN 3-STEP LEAD WIZARD */}
+            <div className="lg:col-span-5">
+              <LeadWizard defaultSource="GOOGLE_ADS" />
             </div>
 
           </div>
-
-          {/* RIGHT: MODERN 3-STEP LEAD WIZARD */}
-          <div className="lg:col-span-5">
-            <LeadWizard defaultSource="GOOGLE_ADS" />
-          </div>
-
         </div>
       </section>
 
-      {/* 4. 3-KOLONLU ENDÜSTRİYEL MÜHENDİSLİK KRİTERLERİ BLOĞU */}
-      <section className="py-6 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      {/* 4. 3-KOLONLU NET STANDARTLAR (TEKNİK + ANLAŞILIR DİL) */}
+      <section className="py-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-5">
           <div className="metric-dash-card">
             <div className="font-mono text-2xl sm:text-3xl font-extrabold text-slate-900 mb-1">
-              EN 1504-2
+              2–4 Gün
             </div>
             <div className="text-xs font-heading font-bold text-slate-900 uppercase tracking-wider">
-              Endüstriyel Reçine Standardı
+              Hızlı Uygulama &amp; Teslim
             </div>
-            <div className="text-xs text-slate-500 font-normal mt-1">
-              Beton koruma ve yüksek yapışma aderansı şartnamesi
+            <div className="text-xs text-slate-500 font-normal mt-1.5 leading-relaxed">
+              İşletmenizi durdurmadan planlı uygulama (EN 1504-2 standartlı solventsiz reçine).
             </div>
           </div>
 
           <div className="metric-dash-card">
             <div className="font-mono text-2xl sm:text-3xl font-extrabold text-slate-900 mb-1">
-              &lt; %4 <span className="text-base font-medium text-slate-400">Nem</span>
+              &lt; %4 <span className="text-base font-medium text-slate-400">Nem Testi</span>
             </div>
             <div className="text-xs font-heading font-bold text-slate-900 uppercase tracking-wider">
-              Lazerli Zemin Kabul Kriteri
+              Kabarmaya Karşı Lazer Ölçüm
             </div>
-            <div className="text-xs text-slate-500 font-normal mt-1">
-              Üstü ölçümlerde negatif su bariyerli epoksi astar zorunluluğu
+            <div className="text-xs text-slate-500 font-normal mt-1.5 leading-relaxed">
+              Betonun nemini ölçmeden boya sürmüyoruz; nemli zeminde özel bariyer astar uygularız.
             </div>
           </div>
 
@@ -144,10 +149,10 @@ export default function AntalyaEpoksiMasterSalesPage() {
               R10 – R12
             </div>
             <div className="text-xs font-heading font-bold text-slate-900 uppercase tracking-wider">
-              DIN 51130 Kaymazlık Sınıfı
+              Kaymaz &amp; Hijyenik Yüzey
             </div>
-            <div className="text-xs text-slate-500 font-normal mt-1">
-              Otopark rampaları ve ıslak üretim holleri için iş güvenliği uyumu
+            <div className="text-xs text-slate-500 font-normal mt-1.5 leading-relaxed">
+              Otopark rampası, garaj ve ıslak alanlarda kaydırmaz güvenlik (DIN 51130 uyumlu).
             </div>
           </div>
         </div>
@@ -184,73 +189,65 @@ export default function AntalyaEpoksiMasterSalesPage() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 max-w-5xl mx-auto">
-          <div className="bg-white border-2 border-slate-900 p-6 sm:p-7 rounded-3xl shadow-2xs space-y-4">
-            <div className="flex items-center gap-2 text-slate-900 font-heading font-bold text-sm sm:text-base uppercase">
-              <svg className="w-5 h-5 stroke-current text-amber-600 fill-none stroke-2" viewBox="0 0 24 24">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl mx-auto">
+          <div className="bg-[#0B1120] text-white border border-slate-800 p-7 sm:p-8 rounded-3xl shadow-xl space-y-5">
+            <div className="flex items-center gap-2.5 text-amber-400 font-heading font-bold text-xs sm:text-sm uppercase tracking-wider pb-3 border-b border-white/10">
+              <svg className="w-5 h-5 stroke-current text-amber-400 fill-none stroke-2" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
               </svg>
-              <span>NOVA EPOKSİ SİSTEMLERİ</span>
+              <span>Nova Epoksi Standardı</span>
             </div>
-            <ul className="space-y-3 text-xs sm:text-sm font-medium text-slate-700">
+            <ul className="space-y-3.5 text-xs sm:text-sm font-medium text-slate-200">
               <li className="flex items-start gap-2.5">
-                <svg className="w-4 h-4 stroke-current text-amber-600 fill-none stroke-2 shrink-0 mt-0.5" viewBox="0 0 24 24">
+                <svg className="w-4 h-4 stroke-current text-amber-400 fill-none stroke-2 shrink-0 mt-0.5" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
                 </svg>
-                <span>Lazerli nem ölçümü ve elmas silim ile zemin hazırlığı (Yüksek aderans ve nem bariyeri koruması)</span>
+                <span>Lazerli nem ölçümü ve elmas silim ile doğru zemin hazırlığı (kabarmayan güçlü yapışma)</span>
               </li>
               <li className="flex items-start gap-2.5">
-                <svg className="w-4 h-4 stroke-current text-amber-600 fill-none stroke-2 shrink-0 mt-0.5" viewBox="0 0 24 24">
+                <svg className="w-4 h-4 stroke-current text-amber-400 fill-none stroke-2 shrink-0 mt-0.5" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
                 </svg>
-                <span>Keşif sonrası yazılı sabit fiyat sözleşmesi (Yetkili uygulayıcı partner güvencesi)</span>
+                <span>Keşif sonrası yazılı sabit fiyat sözleşmesi — iş ortasında ek masraf çıkmaz</span>
               </li>
               <li className="flex items-start gap-2.5">
-                <svg className="w-4 h-4 stroke-current text-amber-600 fill-none stroke-2 shrink-0 mt-0.5" viewBox="0 0 24 24">
+                <svg className="w-4 h-4 stroke-current text-amber-400 fill-none stroke-2 shrink-0 mt-0.5" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
                 </svg>
-                <span>Üretici teknik föylü (TDS) solventsiz saf epoksi ve poliüretan reçineler</span>
+                <span>Teknik belgeli, solventsiz saf epoksi ve poliüretan reçineler</span>
               </li>
               <li className="flex items-start gap-2.5">
-                <svg className="w-4 h-4 stroke-current text-amber-600 fill-none stroke-2 shrink-0 mt-0.5" viewBox="0 0 24 24">
+                <svg className="w-4 h-4 stroke-current text-amber-400 fill-none stroke-2 shrink-0 mt-0.5" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
                 </svg>
-                <span>Uygulama sonrası yazılı şartname uygunluk ve işçilik garantisi</span>
+                <span>Uygulama sonrası yazılı işçilik ve malzeme garantisi</span>
               </li>
             </ul>
           </div>
 
-          <div className="bg-slate-50 border border-slate-200 p-6 sm:p-7 rounded-3xl text-slate-500 space-y-4">
-            <div className="flex items-center gap-2 text-slate-600 font-heading font-semibold text-sm sm:text-base uppercase">
+          <div className="bg-white border border-slate-200 p-7 sm:p-8 rounded-3xl text-slate-600 space-y-5">
+            <div className="flex items-center gap-2.5 text-slate-500 font-heading font-bold text-xs sm:text-sm uppercase tracking-wider pb-3 border-b border-slate-200">
               <svg className="w-5 h-5 stroke-current text-slate-400 fill-none stroke-2" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
+                <path strokeLinecap="round" strokeLinejoin="round" d="M12 9v3.75m9-.75a9 9 0 11-18 0 9 9 0 0118 0zm-9 3.75h.008v.008H12v-.008z" />
               </svg>
-              <span>Standart Serbest Ustalar</span>
+              <span>Ölçümsüz &amp; Kayıt Dışı Uygulamalar</span>
             </div>
-            <ul className="space-y-3 text-xs sm:text-sm font-normal text-slate-500">
+            <ul className="space-y-3.5 text-xs sm:text-sm font-normal text-slate-600">
               <li className="flex items-start gap-2.5">
-                <svg className="w-4 h-4 stroke-current text-slate-400 fill-none stroke-2 shrink-0 mt-0.5" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
-                </svg>
-                <span>Nem ölçümü yapmadan uygulama (1 yıl içinde kabarma ve çatlama)</span>
+                <span className="text-slate-400 font-bold">—</span>
+                <span>Nem ölçümü yapılmadan sürülen kaplama 1 yıl içinde kabarır ve soyulur</span>
               </li>
               <li className="flex items-start gap-2.5">
-                <svg className="w-4 h-4 stroke-current text-slate-400 fill-none stroke-2 shrink-0 mt-0.5" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
-                </svg>
-                <span>İş ortasında "astar yetmedi, metrekare fazla çıktı" ek masrafları</span>
+                <span className="text-slate-400 font-bold">—</span>
+                <span>İş ortasında "astar yetmedi, zemin emdi" diyerek büyüyen beklenmedik faturalar</span>
               </li>
               <li className="flex items-start gap-2.5">
-                <svg className="w-4 h-4 stroke-current text-slate-400 fill-none stroke-2 shrink-0 mt-0.5" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
-                </svg>
-                <span>Tinerle inceltilmiş ucuz boya benzeri kimyasal kullanımı</span>
+                <span className="text-slate-400 font-bold">—</span>
+                <span>Tinerle inceltilmiş ucuz boya yüzünden araç lastiğiyle anında çizilen yüzey</span>
               </li>
               <li className="flex items-start gap-2.5">
-                <svg className="w-4 h-4 stroke-current text-slate-400 fill-none stroke-2 shrink-0 mt-0.5" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
-                </svg>
-                <span>İş bitince telefonlara çıkmama, garantisiz teslimat</span>
+                <span className="text-slate-400 font-bold">—</span>
+                <span>Yazılı garanti olmadığı için sorun çıktığında muhatap bulamama</span>
               </li>
             </ul>
           </div>
@@ -281,34 +278,44 @@ export default function AntalyaEpoksiMasterSalesPage() {
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-5 max-w-6xl mx-auto">
-            <div className="bg-slate-50 border border-slate-200 p-6 rounded-3xl space-y-3">
-              <div className="text-amber-700 font-mono font-bold text-xs">3.0 – 4.0 mm MULTILAYER</div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 max-w-7xl mx-auto">
+            <div className="bg-slate-50 border border-slate-200/90 hover:border-amber-400/70 transition-colors p-6 rounded-3xl space-y-3">
+              <div className="text-amber-700 font-mono font-bold text-[11px] uppercase tracking-wider">3.0 – 4.0 mm Multilayer</div>
               <h3 className="font-heading font-extrabold text-sm text-slate-900">
-                Döşemealtı OSB &amp; Ağır Forklift Holleri
+                Fabrika &amp; Döşemealtı OSB Holleri
               </h3>
-              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
-                Elmas silim hazırlığı + epoksi nem bariyer astar + silis/kuvars kum dolgulu ara kat + yüksek aşınma dayanımlı tekstürlü son kat. 3–5 ton forklift trafiğine uygun projelendirme.
+              <p className="text-xs sm:text-[13px] text-slate-600 leading-relaxed font-normal">
+                Elmas silim hazırlığı + nem bariyerli astar + kuvars dolgulu ara kat. Ağır forklift ve palet trafiğine uzun yıllar dayanır.
               </p>
             </div>
 
-            <div className="bg-slate-50 border border-slate-200 p-6 rounded-3xl space-y-3">
-              <div className="text-amber-700 font-mono font-bold text-xs">DIN 51130 R10 – R12 KAYMAZ</div>
+            <div className="bg-slate-50 border border-slate-200/90 hover:border-amber-400/70 transition-colors p-6 rounded-3xl space-y-3">
+              <div className="text-amber-700 font-mono font-bold text-[11px] uppercase tracking-wider">Kaymaz R10 – R12</div>
               <h3 className="font-heading font-extrabold text-sm text-slate-900">
-                Site, AVM &amp; Rezidans Kapalı Otoparkları
+                Site, AVM &amp; Villa Otoparkları
               </h3>
-              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
-                Tozumayı önleyen portakal kabuğu tekstürlü epoksi, kaymaz rampa kuvars serpmesi, gün ışığı gören rampalarda UV dayanımlı alifatik poliüretan son kat ve trafik çizgileri.
+              <p className="text-xs sm:text-[13px] text-slate-600 leading-relaxed font-normal">
+                Tozumayan portakal kabuğu epoksi, kaymaz rampa uygulaması, UV korumalı son kat ve net park/yön çizgileri.
               </p>
             </div>
 
-            <div className="bg-slate-50 border border-slate-200 p-6 rounded-3xl space-y-3">
-              <div className="text-amber-700 font-mono font-bold text-xs">4.0 – 6.0 mm HACCP POLİÜRETAN</div>
+            <div className="bg-slate-50 border border-slate-200/90 hover:border-amber-400/70 transition-colors p-6 rounded-3xl space-y-3">
+              <div className="text-amber-700 font-mono font-bold text-[11px] uppercase tracking-wider">HACCP Hijyenik Poliüretan</div>
               <h3 className="font-heading font-extrabold text-sm text-slate-900">
-                Otel Mutfakları, Soğuk Hava &amp; Gıda Tesisleri
+                Otel Mutfakları &amp; Soğuk Hava
               </h3>
-              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
-                -25°C soğuk odalardan +100°C basınçlı sıcak su yıkamasına kadar termal şoka dayanıklı, derzsiz antibakteriyel poliüretan beton sistemleri.
+              <p className="text-xs sm:text-[13px] text-slate-600 leading-relaxed font-normal">
+                Sıcak su yıkamasına ve soğuk oda şoklarına dayanıklı, derzsiz, bakteri barındırmayan poliüretan zemin sistemleri.
+              </p>
+            </div>
+
+            <div className="bg-slate-50 border border-slate-200/90 hover:border-amber-400/70 transition-colors p-6 rounded-3xl space-y-3">
+              <div className="text-amber-700 font-mono font-bold text-[11px] uppercase tracking-wider">Self-Leveling Parlak / Mat</div>
+              <h3 className="font-heading font-extrabold text-sm text-slate-900">
+                Mağaza, Ofis, Klinik &amp; Garaj
+              </h3>
+              <p className="text-xs sm:text-[13px] text-slate-600 leading-relaxed font-normal">
+                Derzsiz, modern görünümlü, leke tutmayan ve silmesi çok kolay dekoratif epoksi zemin — hem iş yerleri hem ev garajları için.
               </p>
             </div>
           </div>

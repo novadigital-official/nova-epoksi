@@ -157,6 +157,43 @@ const jsonLd = {
       'provider': { '@id': 'https://www.antalyaepoksizemin.com.tr/#business' },
       'areaServed': 'Antalya',
       'serviceType': 'Poliüretan Zemin Kaplama'
+    },
+    {
+      '@type': 'FAQPage',
+      'mainEntity': [
+        {
+          '@type': 'Question',
+          'name': 'Antalya epoksi zemin kaplama fiyatları ne kadar?',
+          'acceptedAnswer': {
+            '@type': 'Answer',
+            'text': 'Antalya genelinde epoksi zemin kaplama uygulamaları zemin durumuna, kaplama kalınlığına ve metrekareye göre ortalama 200 TL/m²’den başlamaktadır. Net fiyat ücretsiz yerinde lazerli keşif sonrası yazılı sözleşmeyle sabitlenir.'
+          }
+        },
+        {
+          '@type': 'Question',
+          'name': 'Epoksi kaplama sadece fabrikalar için mi, garaj ve dükkanlarda da yapılır mı?',
+          'acceptedAnswer': {
+            '@type': 'Answer',
+            'text': 'Fabrika, OSB ve soğuk hava depolarının yanı sıra site otoparkları, villa garajları, mağazalar, showroomlar, ofisler ve otel mutfakları için de epoksi, beton silim ve poliüretan zemin kaplama yapıyoruz.'
+          }
+        },
+        {
+          '@type': 'Question',
+          'name': 'Epoksi zemin uygulaması kaç günde kurur ve kullanıma açılır?',
+          'acceptedAnswer': {
+            '@type': 'Answer',
+            'text': 'Alan büyüklüğüne ve seçilen sisteme bağlı olarak uygulama genellikle 2 ila 4 gün içinde tamamlanır; 24 saat sonra yaya trafiğine, 72 saat sonra araç ve forklift trafiğine açılır.'
+          }
+        },
+        {
+          '@type': 'Question',
+          'name': 'Keşif ve nem ölçümü ücretli mi?',
+          'acceptedAnswer': {
+            '@type': 'Answer',
+            'text': 'Hayır. Antalya merkez, OSB ve ilçelerde yerinde zemin incelemesi, lazerli nem ölçümü ve yazılı teklif tamamen ücretsizdir.'
+          }
+        }
+      ]
     }
   ]
 };
