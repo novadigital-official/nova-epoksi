@@ -3,22 +3,23 @@
 @tailwind utilities;
 
 /* ═══════════════════════════════════════════════════════════
-   ANTALYA NOVA EPOKSI — 2026 ULTRA-CRISP CORPORATE TYPOGRAPHY SYSTEM
-   Primary Font: Plus Jakarta Sans (Clean, High-Readability Geometric Sans)
-   Data Font: JetBrains Mono (Precision Engineering Metrics)
+   ANTALYA NOVA EPOKSI — 2026 ARCHITECTURAL CONCRETE & OBSIDIAN SYSTEM
+   Primary Font: Plus Jakarta Sans
+   Data / Spec Font: JetBrains Mono
+   Palette: Concrete (#F5F4F0) · Obsidian (#121316) · Precision Amber (#D97706 / #F59E0B)
    ═══════════════════════════════════════════════════════════ */
 
-*, *::before, *::after {
+@layer base {
+  *, *::before, *::after {
     box-sizing: border-box;
-}
+  }
 
-html, body {
+  html, body {
     font-family: var(--font-sans), 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-    background-color: #F8FAFC;
-    color: #0F172A;
+    background-color: #F5F4F0;
+    color: #121316;
     line-height: 1.6;
     font-size: 16px;
-    font-weight: 500;
     width: 100%;
     max-width: 100vw;
     overflow-x: hidden;
@@ -26,74 +27,98 @@ html, body {
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     text-rendering: optimizeLegibility;
-}
+  }
 
-/* Headings: Bold, Crisp, High-Contrast Tracking */
-h1, h2, h3, h4, h5, h6 {
+  h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-sans), 'Plus Jakarta Sans', sans-serif;
     letter-spacing: -0.03em;
     font-weight: 800;
-    color: #0F172A;
-    line-height: 1.2;
+    line-height: 1.15;
+  }
 }
 
-p {
-    font-weight: 500;
-    color: #475569;
-    line-height: 1.65;
+/* Architectural Drafting Grid — Light Concrete */
+.bg-arch-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(18, 19, 22, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(18, 19, 22, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
 }
 
-/* Metric Cards */
+/* Architectural Drafting Grid — Matte Obsidian */
+.bg-arch-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Metric Cards (kept for subpage compatibility) */
 .metric-dash-card {
-    background: #FFFFFF;
-    border: 1px solid #E2E8F0;
-    border-radius: 20px;
-    padding: 26px;
-    text-align: left;
-    transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  background: #FFFFFF;
+  border: 1px solid #DDDAD0;
+  border-radius: 16px;
+  padding: 24px;
+  text-align: left;
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .metric-dash-card:hover {
-    border-color: #F59E0B;
-    transform: translateY(-3px);
-    box-shadow: 0 16px 32px -8px rgba(245, 158, 11, 0.15);
+  border-color: #D97706;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px -10px rgba(18, 19, 22, 0.12);
 }
 
-/* Buttons */
+/* Industrial Amber Action Button (subpage compatibility) */
 .btn-industrial-yellow {
-    background: linear-gradient(135deg, #F59E0B 0%, #D97706 100%);
-    color: #0F172A;
-    font-family: var(--font-sans), 'Plus Jakarta Sans', sans-serif;
-    font-weight: 800;
-    border-radius: 16px;
-    box-shadow: 0 4px 14px rgba(245, 158, 11, 0.35);
-    transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  background: linear-gradient(135deg, #F59E0B 0%, #D97706 100%);
+  color: #121316;
+  font-family: var(--font-sans), 'Plus Jakarta Sans', sans-serif;
+  font-weight: 800;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(217, 119, 6, 0.28);
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .btn-industrial-yellow:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 8px 22px rgba(245, 158, 11, 0.45);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(217, 119, 6, 0.38);
 }
 
-/* Slim Modern Scrollbar */
+/* Subtle fade-in for interactive wizard steps */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.22s ease-out forwards;
+}
+
+/* Slim Architectural Scrollbar */
 ::-webkit-scrollbar {
-    width: 6px;
-    height: 6px;
+  width: 6px;
+  height: 6px;
 }
 ::-webkit-scrollbar-track {
-    background: #F1F5F9;
+  background: #ECEAE3;
 }
 ::-webkit-scrollbar-thumb {
-    background: #CBD5E1;
-    border-radius: 9999px;
+  background: #B8B3A6;
+  border-radius: 9999px;
 }
 ::-webkit-scrollbar-thumb:hover {
-    background: #94A3B8;
+  background: #121316;
 }
 
 @media (max-width: 768px) {
-    html, body {
-        overflow-x: hidden !important;
-    }
+  html, body {
+    overflow-x: hidden !important;
+  }
 }

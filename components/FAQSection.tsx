@@ -1,7 +1,7 @@
 'use client';
 
 // ═══════════════════════════════════════════════════════════
-// NOVA EPOKSI ANTALYA — SIKÇA SORULAN TEKNİK & TİCARİ SORULAR
+// NOVA EPOKSİ ANTALYA — 2026 ARCHITECTURAL FAQ ACCORDION
 // ═══════════════════════════════════════════════════════════
 
 import React, { useState } from 'react';
@@ -12,16 +12,16 @@ const FAQ_ITEMS = [
     a: 'Evet. Belirttiğimiz tüm birim fiyatlar anahtar teslimdir. Lazerli nem analizi, elmas silim ile zemin hazırlığı, epoksi astar, çukur ve derz tamiratları, ara katman ve son kat yüksek mukavemetli epoksi kaplama ile işçilik fiyata eksiksiz dahildir. Süreç içerisinde sürpriz ek maliyet çıkarılmaz.'
   },
   {
-    q: 'Epoksi Zemin Kaç Günde Kurur ve Tesis Ne Zaman Faaliyete Geçer?',
-    a: 'Uygulama tamamlandıktan 24 saat sonra zemin hafif yaya trafiğine açılır. 48 saat sonra ise forklift, transpalet ve ağır tonajlı araç trafiğine tam mukavemetle hazır hale gelir. Tesisinizin üretim kaybını minimuma indirmek için vardiya dışı veya hafta sonu çalışma planlaması yapılabilmektedir.'
+    q: 'Epoksi Zemin Kaç Günde Kurur ve Alan Ne Zaman Kullanılır?',
+    a: 'Uygulama tamamlandıktan 24 saat sonra zemin yaya trafiğine açılır. 48 saat sonra ise araç, forklift ve ağır tonajlı yük trafiğine tam mukavemetle hazır hale gelir. İşletmenizin durmaması için vardiya dışı veya hafta sonu çalışma planlaması yapılabilir.'
   },
   {
     q: 'Yağlı, Çatlak veya Nemli Eski Beton Zeminlere Uygulama Yapılabilir mi?',
-    a: 'Evet. Yağ emmiş beton yüzeyler endüstriyel çözücüler ve elmas frezeleme ile arındırılır. Zemindeki çatlaklar ve kılcal yarıklar epoksi tamir harcıyla monolitik olarak kilitlenir. Nem oranı yüksek zeminlerde ise nem bariyerli özel astar sistemi uygulanarak kabarma riski tamamen engellenir.'
+    a: 'Evet. Yağ emmiş beton yüzeyler endüstriyel çözücüler ve elmas frezeleme ile arındırılır. Zemindeki çatlaklar epoksi tamir harcıyla monolitik olarak kilitlenir. Nem oranı yüksek zeminlerde ise nem bariyerli özel astar uygulanarak kabarma riski engellenir.'
   },
   {
     q: 'Epoksi Kaplamanın Kullanım Ömrü ve Garantisi Ne Kadardır?',
-    a: 'Tesisinizin maruz kalacağı mekanik ve kimyasal yüke göre projelendirilen multilayer ve self-leveling sistemlerimizin kullanım ömrü 10 ila 15 yıldır. Uygulamalarımıza çatlama, kabarma ve kalkmaya karşı resmi yazılı sözleşme garantisi veriyoruz.'
+    a: 'Mekanik ve kimyasal yüke göre projelendirilen multilayer ve self-leveling sistemlerimizin kullanım ömrü 10 ila 15 yıldır. Uygulamalarımıza çatlama, kabarma ve kalkmaya karşı resmi yazılı sözleşme garantisi veriyoruz.'
   },
   {
     q: 'Antalya OSB ve İlçelerinde Keşif ve Zemin Analizi Ücretli midir?',
@@ -33,44 +33,45 @@ export default function FAQSection() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <div id="faq" className="w-full space-y-8">
-      {/* Header */}
-      <div className="text-center max-w-3xl mx-auto space-y-2">
-        <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs font-heading font-semibold bg-slate-100 text-slate-700 uppercase tracking-wider">
-          <span>Teknik Danışmanlık</span>
+    <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+      <div className="lg:col-span-4 space-y-3 lg:sticky lg:top-24">
+        <div className="inline-flex items-center gap-2.5">
+          <span className="h-px w-6 bg-[#D97706]" aria-hidden="true" />
+          <span className="font-mono text-[11px] font-bold text-[#D97706] uppercase tracking-[0.16em]">
+            Sıkça Sorulanlar
+          </span>
         </div>
-        <h2 className="text-2xl sm:text-3xl md:text-4xl font-heading font-extrabold text-slate-900 tracking-tight">
-          Sıkça Sorulan Sorular & Teknik Detaylar
+        <h2 className="text-2xl sm:text-3xl font-heading font-extrabold text-[#121316] tracking-tight">
+          Epoksi Zemin Hakkında Net Cevaplar
         </h2>
-        <p className="text-xs sm:text-sm text-slate-500 max-w-2xl mx-auto font-normal">
-          Epoksi zemin kaplama süreci, kuruma süreleri, m² maliyetleri ve garanti şartları hakkında merak edilenler.
+        <p className="text-xs sm:text-sm text-[#575A65] leading-relaxed">
+          Fiyatlandırma, kuruma süresi, nem bariyeri ve garanti koşulları hakkında en sık sorulan sorular.
         </p>
       </div>
 
-      {/* Accordion List */}
-      <div className="max-w-4xl mx-auto space-y-3">
+      <div className="lg:col-span-8 border-t border-[#CFCBC0]">
         {FAQ_ITEMS.map((faq, idx) => {
           const isOpen = openIndex === idx;
           return (
-            <div
-              key={idx}
-              className="bg-white border border-slate-200/90 rounded-2xl overflow-hidden shadow-2xs transition-all"
-            >
+            <div key={idx} className="border-b border-[#CFCBC0]">
               <button
                 type="button"
                 onClick={() => setOpenIndex(isOpen ? null : idx)}
-                className="w-full p-4 sm:p-5 text-left font-heading font-bold text-xs sm:text-sm text-slate-900 flex items-center justify-between gap-4 cursor-pointer hover:bg-slate-50 transition-colors"
+                aria-expanded={isOpen}
+                className="w-full py-5 text-left font-heading font-bold text-sm sm:text-[15px] text-[#121316] flex items-center justify-between gap-4 cursor-pointer hover:text-[#D97706] transition-colors"
               >
                 <span>{faq.q}</span>
-                <span className={`w-6 h-6 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 transition-transform duration-200 shrink-0 ${isOpen ? 'rotate-180 bg-amber-100 text-amber-900' : ''}`}>
-                  <svg className="w-3.5 h-3.5 stroke-current fill-none stroke-2" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
-                  </svg>
+                <span
+                  className={`w-7 h-7 rounded-lg flex items-center justify-center font-mono text-sm shrink-0 transition-colors ${
+                    isOpen ? 'bg-[#121316] text-[#F59E0B]' : 'bg-[#ECEAE3] text-[#121316]'
+                  }`}
+                >
+                  {isOpen ? '−' : '+'}
                 </span>
               </button>
 
               {isOpen && (
-                <div className="px-4 sm:px-5 pb-5 pt-1 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 bg-slate-50/30 font-normal">
+                <div className="pb-5 pr-8 text-xs sm:text-sm text-[#454852] leading-relaxed">
                   {faq.a}
                 </div>
               )}
