@@ -43,7 +43,7 @@ export default function FabrikaEpoksiPage() {
               🏭 AĞIR SANAYİ VE FABRİKA UZMANI
             </span>
             <h1 className="text-3xl sm:text-5xl font-black text-white leading-tight mb-4">
-              Antalya Fabrika & Depo <span className="text-orange-500">Ağır Yük Epoksi</span> Kaplama
+              Antalya Fabrika & Depo  Kaplama
             </h1>
             <p className="text-slate-300 text-base sm:text-lg mb-6 leading-relaxed">
               Forklift trafiğine, kimyasal dökülmelere ve aşınmaya son veren 3mm kaymaz multilayer epoksi zemin kaplama.

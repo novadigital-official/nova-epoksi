@@ -4,7 +4,7 @@ import BeforeAfterSlider from '../../components/BeforeAfterSlider';
 import TrustBadges from '../../components/TrustBadges';
 
 export const metadata: Metadata = {
-  title: 'Antalya Poliüretan Zemin Kaplama | HACCP Onaylı Otel & Gıda Zemini — Nova Zemin',
+  title: 'Antalya Poliüretan Zemin Kaplama | Gıda Hijyenine Uygun Otel ve Mutfak Zemini — Nova Zemin',
   description: 'Antalya otel mutfakları, restoranlar, gıda tesisleri ve açık teraslar için esnek, çatlamayan, UV dayanımlı ve antibakteriyel poliüretan zemin kaplama çözümleri.',
   keywords: [
     'antalya poliüretan zemin',
@@ -91,7 +91,7 @@ export default function AntalyaPoliuretanZeminPage() {
               🛡️ HACCP UYUMLU ESNEK & HİJYENİK ZEMİN
             </span>
             <h1 className="text-3xl sm:text-5xl font-black text-slate-900 leading-tight mb-4 tracking-tight">
-              Antalya Poliüretan Zemin: <span className="text-emerald-600">Çatlamayan, UV Dayanımlı</span>
+              Antalya Poliüretan Zemin: 
             </h1>
             <p className="text-slate-600 text-base sm:text-lg mb-6 leading-relaxed">
               Otel mutfakları, restoranlar, gıda imalathaneleri ve açık teraslar için esnek yapılı, sıcak-soğuk şoklarına dayanıklı, sararmayan ve antibakteriyel poliüretan zemin kaplama sistemleri.
@@ -99,7 +99,7 @@ export default function AntalyaPoliuretanZeminPage() {
 
             <div className="grid grid-cols-2 gap-3 mb-6 text-xs font-bold text-slate-700">
               <div className="p-3 bg-white rounded-xl border border-slate-200 shadow-sm flex items-center gap-2">
-                <span className="text-emerald-500">✓</span> HACCP ve Gıda Onaylı
+                <span className="text-emerald-500">✓</span> Gıda Hijyenine Uygun (Üretici TDS Belgeli)
               </div>
               <div className="p-3 bg-white rounded-xl border border-slate-200 shadow-sm flex items-center gap-2">
                 <span className="text-emerald-500">✓</span> UV Işınlarına Karşı Sararmaz

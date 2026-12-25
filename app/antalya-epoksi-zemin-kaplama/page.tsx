@@ -4,7 +4,7 @@ import BeforeAfterSlider from '../../components/BeforeAfterSlider';
 
 export const metadata: Metadata = {
   title: 'Epoksi Zemin Kaplama Antalya | Nova Epoksi',
-  description: 'Antalya epoksi zemin kaplama, fabrika zemin kaplamaları, garaj epoksi ve otopark epoksi çözümleri. 10 yıl garantili teslimat.',
+  description: 'Antalya epoksi zemin kaplama, fabrika zemin kaplamaları, garaj epoksi ve otopark epoksi çözümleri. yazılı işçilik garantili teslimat.',
   keywords: ['epoksi zemin kaplama antalya', 'antalya epoksi', 'garaj epoksi antalya', 'fabrika epoksi antalya'],
   alternates: {
     canonical: 'https://www.antalyaepoksizemin.com.tr/antalya-epoksi-zemin-kaplama',
@@ -70,10 +70,10 @@ export default function AntalyaSEOPage() {
               📍 ANTALYA EPOKSİ ZEMİN KAPLAMA UZMANI
             </span>
             <h1 className="text-3xl sm:text-5xl font-black text-white leading-tight mb-4">
-              Epoksi Zemin Kaplama <span className="text-orange-500">Antalya</span>
+              Epoksi Zemin Kaplama 
             </h1>
             <p className="text-slate-300 text-base sm:text-lg mb-6 leading-relaxed">
-              Muratpaşa, Kepez, Konyaaltı, Döşemealtı ve tüm Antalya genelinde fabrika, depo, otopark ve garaj zeminlerinizi 10 yıl garantili epoksi sistemleriyle kaplıyoruz.
+              Muratpaşa, Kepez, Konyaaltı, Döşemealtı ve tüm Antalya genelinde fabrika, depo, otopark ve garaj zeminlerinizi yazılı işçilik garantili epoksi sistemleriyle kaplıyoruz.
             </p>
           </div>
 

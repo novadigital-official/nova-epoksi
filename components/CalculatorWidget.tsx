@@ -231,6 +231,13 @@ export default function CalculatorWidget() {
               />
             </div>
 
+            <label className="flex items-start gap-2.5 text-xs text-slate-600 cursor-pointer pt-1">
+              <input type="checkbox" required className="mt-0.5 accent-slate-900" />
+              <span>
+                6698 sayılı KVKK kapsamında paylaştığım iletişim bilgilerimin yalnızca keşif ve fiyat teklifi hazırlanması amacıyla işlenmesini kabul ediyorum.
+              </span>
+            </label>
+
             <button
               type="submit"
               disabled={isPending}

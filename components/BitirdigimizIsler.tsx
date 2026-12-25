@@ -71,12 +71,16 @@ const PROJECTS: ProjectItem[] = [
 
 export default function BitirdigimizIsler() {
   const [selectedFilter, setSelectedFilter] = useState<string>('Tümü');
-  const categories = ['Tümü', 'Fabrika', 'Otopark', 'Depo', 'Ticari', 'Otomotiv'];
+  const categories = ['Tümü', 'Fabrika ve Depo', 'Otopark ve Otomotiv', 'Ticari ve Otel'];
 
   const filtered =
     selectedFilter === 'Tümü'
       ? PROJECTS
-      : PROJECTS.filter((p) => p.category === selectedFilter);
+      : selectedFilter === 'Fabrika ve Depo'
+        ? PROJECTS.filter((p) => p.category === 'Fabrika' || p.category === 'Depo')
+        : selectedFilter === 'Otopark ve Otomotiv'
+          ? PROJECTS.filter((p) => p.category === 'Otopark' || p.category === 'Otomotiv')
+          : PROJECTS.filter((p) => p.category === 'Ticari' || p.category === 'Depo');
 
   return (
     <div className="w-full space-y-10">

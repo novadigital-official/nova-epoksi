@@ -52,7 +52,7 @@ export default function KepezEpoksiPage() {
               📍 KEPEZ / AKDENİZ SANAYİ / KÜLTÜR / ALTINOVA DEPO HATTI
             </span>
             <h1 className="text-3xl sm:text-5xl font-black text-slate-900 leading-tight mb-4">
-              Kepez Epoksi Zemin & <span className="text-blue-600">Endüstriyel Beton Silim</span>
+              Kepez Epoksi Zemin & 
             </h1>
             <p className="text-slate-600 text-base sm:text-lg mb-6 leading-relaxed">
               Akdeniz Sanayi Sitesi oto ekspertiz/servis istasyonları, Altınova lojistik depoları, soğuk hava tesisleri ve imalathaneler için yağa, kimyasala ve forklift yüküne dayanıklı garantili epoksi zemin sistemleri.

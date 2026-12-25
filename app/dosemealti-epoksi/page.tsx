@@ -5,7 +5,7 @@ import TrustBadges from '../../components/TrustBadges';
 
 export const metadata: Metadata = {
   title: 'Döşemealtı Epoksi Zemin Kaplama & OSB Fabrika Zemini | Nova Epoksi',
-  description: 'Döşemealtı OSB ve Antalya Döşemealtı fabrika, depo ve garaj epoksi zemin kaplama. 10 yıl garantili teslimat.',
+  description: 'Döşemealtı OSB ve Antalya Döşemealtı fabrika, depo ve garaj epoksi zemin kaplama. yazılı işçilik garantili teslimat.',
   keywords: ['döşemealtı epoksi', 'döşemealtı osb fabrika zemin kaplama', 'antalya döşemealtı epoksi'],
   alternates: {
     canonical: 'https://www.antalyaepoksizemin.com.tr/dosemealti-epoksi',
@@ -43,7 +43,7 @@ export default function DosemealtiEpoksiPage() {
               📍 DÖŞEMEALTI OSB BÖLGE MÜDÜRLÜĞÜ
             </span>
             <h1 className="text-3xl sm:text-5xl font-black text-slate-900 leading-tight mb-4">
-              Döşemealtı Epoksi Zemin Kaplama <span className="text-blue-600">Antalya OSB</span>
+              Döşemealtı Epoksi Zemin Kaplama 
             </h1>
             <p className="text-slate-600 text-base sm:text-lg mb-6 leading-relaxed">
               Döşemealtı Organize Sanayi Bölgesi ve çevre tesisler için ağır yük multilayer epoksi, astar ve saha betonu çözümleri.

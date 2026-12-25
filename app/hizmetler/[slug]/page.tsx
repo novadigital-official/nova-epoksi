@@ -11,7 +11,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const { slug } = params;
   
   const title = `${slug.replace(/-/g, ' ').toUpperCase()} — Nova Epoksi Zemin Çözümleri`;
-  const description = `${slug.replace(/-/g, ' ')} alanında 10 yıl garantili endüstriyel epoksi zemin kaplama. m² fiyatı hesaplayın ve yerinde keşif isteyin.`;
+  const description = `${slug.replace(/-/g, ' ')} alanında yazılı işçilik garantili endüstriyel epoksi zemin kaplama. m² fiyatı hesaplayın ve yerinde keşif isteyin.`;
 
   return {
     title,

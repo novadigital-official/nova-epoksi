@@ -52,7 +52,7 @@ export default function MuratpasaEpoksiPage() {
               📍 MURATPAŞA / LARA / KUNDU OTEL & KLİNİK HATTI
             </span>
             <h1 className="text-3xl sm:text-5xl font-black text-slate-900 leading-tight mb-4">
-              Muratpaşa & Lara <span className="text-emerald-600">Hijyenik Epoksi & Poliüretan</span>
+              Muratpaşa & Lara 
             </h1>
             <p className="text-slate-600 text-base sm:text-lg mb-6 leading-relaxed">
               Lara ve Muratpaşa’daki diş/estetik klinikleri, Kundu 5 yıldızlı otel mutfakları, soğuk odalar ve kurumsal showroom’lar için derzsiz antibakteriyel self-leveling epoksi ve termal şok dayanımlı poliüretan beton.

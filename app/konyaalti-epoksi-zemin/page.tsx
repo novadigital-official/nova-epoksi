@@ -52,7 +52,7 @@ export default function KonyaaltiEpoksiPage() {
               📍 KONYAALTI / LİMAN / HURMA / UNCALI / MOLLA YUSUF
             </span>
             <h1 className="text-3xl sm:text-5xl font-black text-slate-900 leading-tight mb-4">
-              Konyaaltı Otopark, Villa Garaj & <span className="text-blue-600">Dekoratif Epoksi</span>
+              Konyaaltı Otopark, Villa Garaj & 
             </h1>
             <p className="text-slate-600 text-base sm:text-lg mb-6 leading-relaxed">
               Konyaaltı bölgesindeki rezidans kapalı otoparkları, özel villa garajları, spor salonları ve kafeler için UV dayanımlı poliüretan, şerit çizgili kaymaz otopark epoksisi ve pürüzsüz self-leveling kaplama.

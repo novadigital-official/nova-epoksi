@@ -232,7 +232,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body className="font-sans antialiased bg-[#F8FAFC] text-slate-900 selection:bg-amber-500 selection:text-slate-950 min-h-screen relative overflow-x-hidden" suppressHydrationWarning>
+      <body className="font-sans antialiased bg-white text-zinc-950 selection:bg-amber-500 selection:text-slate-950 min-h-screen relative overflow-x-hidden" suppressHydrationWarning>
         {children}
         {/* FloatingActionWidget layout'ta — tüm sayfalar otomatik alır */}
         <FloatingActionWidget />

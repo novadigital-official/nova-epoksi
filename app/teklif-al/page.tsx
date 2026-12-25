@@ -4,7 +4,7 @@ import BeforeAfterSlider from '../../components/BeforeAfterSlider';
 
 export const metadata: Metadata = {
   title: 'Antalya Epoksi Zemin Kaplama Fiyatları | Ücretsiz Keşif Al',
-  description: 'Antalya fabrika, depo ve garaj epoksi zemin kaplama fiyatları. 15 dakikada keşif talebi oluşturun, 10 yıl garantili teslimat.',
+  description: 'Antalya fabrika, depo ve garaj epoksi zemin kaplama fiyatları. 15 dakikada keşif talebi oluşturun, yazılı işçilik garantili teslimat.',
   robots: 'noindex, nofollow' // Google Ads ad-group landing page
 };
 
@@ -49,10 +49,10 @@ export default function TeklifAlPage() {
               🔥 ANTALYA GENELİ 15 DAKİKADA KEŞİF
             </span>
             <h1 className="text-3xl sm:text-5xl font-black text-white leading-tight mb-4">
-              Antalya'da <span className="text-orange-500">Dayanıklı & Estetik</span> Epoksi Zemin Kaplama
+              Antalya'da  Epoksi Zemin Kaplama
             </h1>
             <p className="text-slate-300 text-base sm:text-lg mb-6 leading-relaxed">
-              Fabrika, depo, garaj ve otopark alanlarınız için 10 yıl garantili, aşınmaz, tozumasız endüstriyel zemin dönüşümü.
+              Fabrika, depo, garaj ve otopark alanlarınız için yazılı işçilik garantili, aşınmaz, tozumasız endüstriyel zemin dönüşümü.
             </p>
 
             <div className="grid grid-cols-2 gap-4 mb-8">

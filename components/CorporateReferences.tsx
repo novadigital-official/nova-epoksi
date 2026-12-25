@@ -44,10 +44,10 @@ const SERVICE_AREAS = [
   },
   {
     code: 'SEC-06',
-    name: 'Gıda & İlaç Tesisleri',
-    detail: 'HACCP ve Sağlık Bakanlığı onaylı antibakteriyel, derzsiz, hijyenik monolitik zemin.',
+    name: 'Gıda ve Temiz Oda Tesisleri',
+    detail: 'Üretici teknik föylü (TDS), solventsiz, derzsiz ve kolay temizlenen hijyenik zemin sistemleri.',
     image: '/images/saha-kozmetik.png',
-    tag: 'HACCP Uyumlu'
+    tag: 'Hijyenik Yüzey'
   }
 ];
 

@@ -5,7 +5,7 @@ import TrustBadges from '../../components/TrustBadges';
 
 export const metadata: Metadata = {
   title: 'Antalya Fabrika Epoksi Zemin Kaplama Fiyatları & Keşif',
-  description: 'Döşemealtı OSB ve Antalya genelinde fabrika zemin kaplama. 10 yıl garantili, aşınmaz multilayer ve self leveling epoksi.',
+  description: 'Döşemealtı OSB ve Antalya genelinde fabrika ve depo epoksi zemin kaplama. Yazılı işçilik garantili multilayer ve self-leveling sistemler.',
   robots: 'noindex, nofollow'
 };
 
@@ -49,21 +49,21 @@ export default function FabrikaAdsLandingPage() {
             <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-black bg-blue-100 text-blue-800 border border-blue-200 mb-4">
               🏭 ANTALYA OSB FABRİKA TEKLİF FUNNELI
             </span>
-            <h1 className="text-3xl sm:text-5xl font-black text-slate-900 leading-tight mb-4">
-              Antalya Fabrika & Depo <span className="text-blue-600">Ağır Yük Epoksi</span> Zemin Kaplama
+            <h1 className="text-3xl sm:text-5xl font-bold text-slate-900 leading-tight mb-4">
+              Antalya Fabrika ve Depo Epoksi Zemin Kaplama
             </h1>
             <p className="text-slate-600 text-base sm:text-lg mb-6 leading-relaxed">
-              Forklift trafiğine, ağır tonajlı makinelere ve kimyasallara %100 dayanıklı solventsiz multilayer epoksi kaplama altyapısı.
+              Forklift trafiğine, ağır makinelere ve kimyasal dökülmelere dayanıklı solventsiz multilayer epoksi kaplama uygulamaları.
             </p>
 
             <div className="grid grid-cols-2 gap-4 mb-8">
               <div className="bg-white border border-slate-200 p-4 rounded-2xl shadow-sm">
-                <div className="text-2xl font-black text-blue-600">2.500 m²</div>
-                <div className="text-xs text-slate-500 font-bold">Ülker Fabrikası Saha Referansı</div>
+                <div className="text-2xl font-bold text-slate-900">2.500 m²</div>
+                <div className="text-xs text-slate-500 font-medium">Antalya OSB Saha Uygulama Örneği</div>
               </div>
               <div className="bg-white border border-slate-200 p-4 rounded-2xl shadow-sm">
-                <div className="text-2xl font-black text-emerald-600">10 Yıl</div>
-                <div className="text-xs text-slate-500 font-bold">Yazılı Malzeme & İşçilik Garantisi</div>
+                <div className="text-2xl font-bold text-slate-900">2 - 5 Yıl</div>
+                <div className="text-xs text-slate-500 font-medium">Sözleşmeli İşçilik Garantisi</div>
               </div>
             </div>
           </div>
@@ -79,7 +79,7 @@ export default function FabrikaAdsLandingPage() {
         <div className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-sm">
           <h2 className="text-2xl font-black text-slate-900 mb-4">Saha Canlı Uygulama Görseli (Döşemealtı OSB)</h2>
           <div className="h-[380px] rounded-2xl overflow-hidden border border-slate-200 shadow-md">
-            <img src="/images/saha-endustriyel.png" alt="Ülker Fabrikası Epoksi" className="w-full h-full object-cover" />
+            <img src="/images/saha-endustriyel.png" alt="Antalya OSB Fabrika Epoksi Uygulaması" className="w-full h-full object-cover" />
           </div>
         </div>
       </section>

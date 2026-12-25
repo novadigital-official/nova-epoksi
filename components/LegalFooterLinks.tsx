@@ -61,9 +61,9 @@ export default function LegalFooterLinks() {
             {open === 'legal' && (
               <div className="space-y-3 text-xs leading-relaxed text-slate-600">
                 <p>
-                  <strong>Platform İşletmecisi:</strong> Nova Global Bilişim Turizm Organizasyon
-                  Danışmanlık ve Limited Şirketi (Antalya Ticaret Sicili — NACE 62.01.01 Bilişim
-                  &amp; Yazılım Altyapısı / NACE 70.22.02 İşletme ve Süreç Danışmanlığı).
+                  <strong>Platform İşletmecisi:</strong> NOVA GLOBAL BİLİŞİM TURİZM ORGANİZASYON VE DANIŞMANLIK LİMİTED ŞİRKETİ<br />
+                  <strong>MERSİS No:</strong> 0632159982000001 | <strong>Vergi Dairesi / No:</strong> Antalya Kurumlar V.D. 632 159 9820<br />
+                  <strong>Adres:</strong> Kültür Mah. 3856 Sk. 1. Yeşil Yayla Apt. No:2 İç Kapı No:1, Kepez, Antalya | <strong>Tel:</strong> 0507 087 17 89
                 </p>
                 <p>
                   <strong>Hizmet Kapsamı:</strong> Bu web sitesi, Antalya ve Akdeniz bölgesindeki

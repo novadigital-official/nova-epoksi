@@ -3,11 +3,12 @@
 import React, { useState } from 'react';
 
 const FACILITY_TYPES = [
-  { id: 'fabrika', name: 'Fabrika ve OSB', basePrice: 240 },
+  { id: 'fabrika', name: 'Fabrika ve OSB', basePrice: 350 },
   { id: 'depo', name: 'Depo ve Lojistik', basePrice: 200 },
-  { id: 'otopark', name: 'Otopark ve Garaj', basePrice: 210 },
-  { id: 'otel', name: 'Otel, Mağaza ve Mutfak', basePrice: 350 },
-  { id: 'esd', name: 'Poliüretan ve ESD', basePrice: 480 },
+  { id: 'otopark', name: 'Otopark ve Garaj', basePrice: 400 },
+  { id: 'otel', name: 'Otel ve Mutfak', basePrice: 350 },
+  { id: 'magaza', name: 'Mağaza ve Ofis', basePrice: 350 },
+  { id: 'esd', name: 'Poliüretan ve ESD', basePrice: 700 },
 ];
 
 const TONNAGE_LOADS = [
@@ -48,6 +49,7 @@ export default function TeklifHesaplayici() {
   const [name, setName] = useState<string>('');
   const [phone, setPhone] = useState<string>('');
   const [location, setLocation] = useState<string>('Antalya');
+  const [kvkkAccepted, setKvkkAccepted] = useState<boolean>(false);
 
   const volumeDiscount = squareMeters >= 2000 ? 0.88 : squareMeters >= 1000 ? 0.93 : 1.0;
   const baseBudget =
@@ -64,6 +66,7 @@ export default function TeklifHesaplayici() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    if (!kvkkAccepted) return;
     const w = window as Window & { gtag?: (...args: unknown[]) => void };
     w.gtag?.('event', 'generate_lead', {
       conversion_type: 'whatsapp_calculator',
@@ -205,7 +208,7 @@ export default function TeklifHesaplayici() {
               {formatTL(minBudget)} - {formatTL(maxBudget)} TL
             </div>
             <p className="text-xs text-zinc-400 mt-1.5">
-              Ortalama {unitEst} TL/m² ({selectedTonnage.thickness})
+              Ortalama {unitEst} TL/m² KDV dahil tahmini aralık ({selectedTonnage.thickness}). Kesin fiyat keşifte belirlenir.
             </p>
           </div>
 
@@ -237,6 +240,18 @@ export default function TeklifHesaplayici() {
               onChange={(e) => setLocation(e.target.value)}
               className="w-full h-11 rounded-xl bg-zinc-900 border border-zinc-700 px-3.5 text-sm text-white placeholder:text-zinc-500 outline-none focus:border-white"
             />
+            <label className="flex items-start gap-2.5 text-xs text-zinc-300 cursor-pointer pt-1">
+              <input
+                type="checkbox"
+                checked={kvkkAccepted}
+                onChange={(e) => setKvkkAccepted(e.target.checked)}
+                className="mt-0.5 accent-amber-500"
+                required
+              />
+              <span>
+                6698 sayılı KVKK kapsamında bilgilerimin yalnızca keşif ve fiyat teklifi için işlenmesini onaylıyorum.
+              </span>
+            </label>
             <button
               type="submit"
               className="w-full bg-white hover:bg-zinc-200 text-zinc-950 font-semibold h-12 rounded-xl text-sm transition-colors cursor-pointer"

@@ -5,7 +5,7 @@ import TrustBadges from '../../components/TrustBadges';
 
 export const metadata: Metadata = {
   title: 'Self Leveling Epoksi Antalya | Pürüzsüz & Hijyenik Zemin Kaplama',
-  description: 'Antalya self leveling epoksi zemin kaplama. Hastane, gıda fabrikası, otel ve restoranlar için pürüzsüz eksiz zemin. 10 yıl garantili.',
+  description: 'Antalya self leveling epoksi zemin kaplama. Hastane, gıda fabrikası, otel ve restoranlar için pürüzsüz eksiz zemin. yazılı işçilik garantili.',
   keywords: ['self leveling epoksi antalya', 'pürüzsüz epoksi zemin antalya', 'hijyenik epoksi zemin'],
   alternates: {
     canonical: 'https://www.antalyaepoksizemin.com.tr/self-leveling-epoksi',
@@ -43,7 +43,7 @@ export default function SelfLevelingEpoksiPage() {
               ✨ PÜRÜZSÜZ AYNA PARLAKLIĞI
             </span>
             <h1 className="text-3xl sm:text-5xl font-black text-slate-900 leading-tight mb-4">
-              Self Leveling Epoksi Antalya <span className="text-blue-600">Hijyenik Zemin</span>
+              Self Leveling Epoksi Antalya 
             </h1>
             <p className="text-slate-600 text-base sm:text-lg mb-6 leading-relaxed">
               Gıda imalatı, ilaç depoları, hastaneler ve otel mutfakları için cam gibi pürüzsüz, derzsiz, toz tutmayan kendiliğinden yayılan epoksi.

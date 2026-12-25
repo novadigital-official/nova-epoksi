@@ -84,7 +84,7 @@ const GUIDES: Record<string, GuideData> = {
       },
       {
         heading: 'Gıda, Kesimhane, Soğuk Hava ve Otel Mutfaklarında Neden Poliüretan Beton?',
-        body: 'Standart epoksi rijit (sert) bir reçinedir; üzerine sürekli kaynar su dökülür veya -25°C soğuk hava deposunda çalıştırılırsa betonla farklı genleştiği için çatlar. Bu alanlarda betonla aynı termal genleşme katsayısına sahip HACCP sertifikalı Poliüretan Beton (Ucrete tipi) sistemler 10+ yıl sorunsuz hizmet verir.',
+        body: 'Standart epoksi rijit (sert) bir reçinedir; üzerine sürekli kaynar su dökülür veya -25°C soğuk hava deposunda çalıştırılırsa betonla farklı genleştiği için çatlar. Bu alanlarda betonla aynı termal genleşme katsayısına sahip gıda hijyen standartlarına uygun üretici teknik föylü Poliüretan Beton (Ucrete tipi) sistemler 10+ yıl sorunsuz hizmet verir.',
       },
     ],
     faqs: [

@@ -35,6 +35,7 @@ export default function LeadWizard({ defaultSource = 'GOOGLE_ADS' }: { defaultSo
   const [selectedLocation, setSelectedLocation] = useState<string>(ANTALYA_LOCATIONS[0]);
   const [name, setName] = useState<string>('');
   const [phone, setPhone] = useState<string>('');
+  const [kvkkAccepted, setKvkkAccepted] = useState<boolean>(false);
   const [isPending, startTransition] = useTransition();
   const [isSubmitted, setIsSubmitted] = useState<boolean>(false);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
@@ -46,6 +47,10 @@ export default function LeadWizard({ defaultSource = 'GOOGLE_ADS' }: { defaultSo
     setErrorMsg(null);
     if (!name || !phone) {
       setErrorMsg('Lütfen ad soyad ve telefon numaranızı girin.');
+      return;
+    }
+    if (!kvkkAccepted) {
+      setErrorMsg('Devam etmek için KVKK Aydınlatma Metni onay kutusunu işaretlemelisiniz.');
       return;
     }
 
@@ -236,6 +241,19 @@ export default function LeadWizard({ defaultSource = 'GOOGLE_ADS' }: { defaultSo
                 className="w-full h-12 rounded-xl bg-white border border-zinc-300 px-4 text-sm text-zinc-950 outline-none focus:border-zinc-950"
                 required
               />
+
+              <label className="flex items-start gap-2.5 text-xs text-zinc-600 cursor-pointer pt-1">
+                <input
+                  type="checkbox"
+                  checked={kvkkAccepted}
+                  onChange={(e) => setKvkkAccepted(e.target.checked)}
+                  className="mt-0.5 accent-zinc-950"
+                  required
+                />
+                <span>
+                  6698 sayılı KVKK kapsamında iletişim bilgilerimin yalnızca keşif ve fiyat teklifi amacıyla işlenmesini kabul ediyorum.
+                </span>
+              </label>
 
               {errorMsg && <p className="text-xs text-red-600">{errorMsg}</p>}
 

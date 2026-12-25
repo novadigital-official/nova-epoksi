@@ -28,7 +28,7 @@ export default function AntalyaEpoksiMasterSalesPage() {
               </h1>
 
               <p className="text-zinc-600 text-base sm:text-lg leading-relaxed max-w-xl">
-                Uygulama öncesi beton nemini ölçüyor, elmas silimle zemini hazırlıyor ve uzun yıllar soyulmayan, tozumayan, kolay temizlenen zeminler teslim ediyoruz. 200 TL/m²'den başlayan yazılı sabit fiyatlar.
+                Uygulama öncesi beton nemini ölçüyor, elmas silimle zemini hazırlıyor ve uzun ömürlü, kolay temizlenen zeminler teslim ediyoruz. 200 TL/m²'den başlayan KDV dahil tahmini başlangıç fiyatları.
               </p>
 
               <div className="flex flex-wrap gap-3 pt-1">
@@ -79,8 +79,8 @@ export default function AntalyaEpoksiMasterSalesPage() {
               <p className="text-sm text-zinc-600">Otopark rampası, mutfak ve ıslak alanlara uygun yüzeyler.</p>
             </div>
             <div>
-              <strong className="block text-base font-semibold text-zinc-950 mb-1">5 yıl işçilik garantisi</strong>
-              <p className="text-sm text-zinc-600">Keşif sonrası sabit fiyat sözleşmesi ve faturalı uygulama.</p>
+              <strong className="block text-base font-semibold text-zinc-950 mb-1">Yazılı işçilik garantisi</strong>
+              <p className="text-sm text-zinc-600">Keşif sonrası sözleşme kapsamına göre 2 ile 5 yıl arası faturalı garanti.</p>
             </div>
           </div>
         </div>
@@ -179,7 +179,7 @@ export default function AntalyaEpoksiMasterSalesPage() {
           </div>
 
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between text-xs text-zinc-500 gap-3 pt-4 border-t border-zinc-800/80">
-            <span>© 2026 Nova Epoksi Antalya. NOVA GLOBAL BİLİŞİM TURİZM ORGANİZASYON DANIŞMANLIK VE LİMİTED ŞİRKETİ.</span>
+            <span>© 2026 Nova Epoksi Antalya. NOVA GLOBAL BİLİŞİM TURİZM ORGANİZASYON VE DANIŞMANLIK LİMİTED ŞİRKETİ | MERSİS: 0632159982000001 | Antalya Kurumlar V.D. 632 159 9820</span>
             <LegalFooterLinks />
           </div>
         </div>

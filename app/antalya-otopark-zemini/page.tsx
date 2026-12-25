@@ -91,7 +91,7 @@ export default function AntalyaOtoparkZeminiPage() {
               🅿️ SİTELER, REZİDANS VE AVM OTOPARKLARI
             </span>
             <h1 className="text-3xl sm:text-5xl font-black text-slate-900 leading-tight mb-4 tracking-tight">
-              Antalya Otopark Epoksi & <span className="text-blue-600">Kaymaz Rampa Sistemleri</span>
+              Antalya Otopark Epoksi & 
             </h1>
             <p className="text-slate-600 text-base sm:text-lg mb-6 leading-relaxed">
               Yoğun araç trafiğine, lastik sürtünmesine ve motor yağı sızıntılarına dayanıklı portakal kabuğu desenli kapalı otopark epoksisi, kuvars agregalı kaymaz rampa kaplaması ve profesyonel çizgi uygulamaları.
@@ -149,7 +149,7 @@ export default function AntalyaOtoparkZeminiPage() {
                 <tr>
                   <td className="p-4 font-bold text-slate-900">Giriş / Çıkış Dik Rampa Kaplaması</td>
                   <td className="p-4 text-slate-600">Kuvars agregalı antislip zemin</td>
-                  <td className="p-4 text-slate-600">Yağmurlu havada kaymayı %100 önler</td>
+                  <td className="p-4 text-slate-600">Yağmurlu havada kayma riskini önemli ölçüde azaltır</td>
                   <td className="p-4 text-right font-mono font-bold text-blue-600">290 – 420 TL/m²</td>
                 </tr>
                 <tr>

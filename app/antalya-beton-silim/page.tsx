@@ -91,7 +91,7 @@ export default function AntalyaBetonSilimPage() {
               💎 AĞIR HİZMET TİCARİ ZEMİN SİSTEMİ
             </span>
             <h1 className="text-3xl sm:text-5xl font-black text-slate-900 leading-tight mb-4 tracking-tight">
-              Antalya Beton Silim & <span className="text-amber-600">Lityum Silikat Parlatma</span>
+              Antalya Beton Silim & 
             </h1>
             <p className="text-slate-600 text-base sm:text-lg mb-6 leading-relaxed">
               Organize Sanayi Bölgesi fabrikaları, antrepolar, lojistik depolar ve kapalı otoparklar için ağır forklift trafiğine dayanıklı, tozumayan, sıvı geçirimsiz elmas silimli parlak beton zemin uygulamaları.
@@ -99,7 +99,7 @@ export default function AntalyaBetonSilimPage() {
 
             <div className="grid grid-cols-2 gap-3 mb-6 text-xs font-bold text-slate-700">
               <div className="p-3 bg-white rounded-xl border border-slate-200 shadow-sm flex items-center gap-2">
-                <span className="text-amber-500">✓</span> Sıfır Tozuma Garantisi
+                <span className="text-amber-500">✓</span> Tozumayı Önleyen Yüzey Hazırlığı
               </div>
               <div className="p-3 bg-white rounded-xl border border-slate-200 shadow-sm flex items-center gap-2">
                 <span className="text-amber-500">✓</span> Ağır Forklift Direnci

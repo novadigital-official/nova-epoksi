@@ -5,7 +5,7 @@ import TeklifHesaplayici from '../../components/TeklifHesaplayici';
 
 export const metadata: Metadata = {
   title: 'Antalya Villa Garaj Epoksi Zemin Kaplama | Nova Epoksi',
-  description: 'Villa garajları ve kapalı otoparklar için estetik, yağ tutmaz antrasit epoksi kaplama çözümleri. 10 yıl garantili teslimat.',
+  description: 'Villa garajları ve kapalı otoparklar için estetik, yağ tutmaz antrasit epoksi kaplama çözümleri. yazılı işçilik garantili teslimat.',
   keywords: ['garaj epoksi antalya', 'villa garaj zemin kaplama antalya', 'antrasit epoksi garaj'],
   alternates: {
     canonical: 'https://www.antalyaepoksizemin.com.tr/garaj-epoksi-kaplama',
@@ -43,7 +43,7 @@ export default function GarajEpoksiPage() {
               🚗 VİLLA GARAJLARI İÇİN ELİT ESTETİK
             </span>
             <h1 className="text-3xl sm:text-5xl font-black text-white leading-tight mb-4">
-              Antalya Villa & Konut <span className="text-orange-500">Garaj Epoksi</span> Zemin Kaplama
+              Antalya Villa & Konut  Zemin Kaplama
             </h1>
             <p className="text-slate-300 text-base sm:text-lg mb-6 leading-relaxed">
               Sıcak tekerlek yapışmasına, motor yağı lekesine dayanıklı, kaymaz antrasit ve pullu flake garaj epoksisi.

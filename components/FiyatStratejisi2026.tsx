@@ -48,7 +48,7 @@ export default function FiyatStratejisi2026() {
           Epoksi zemin m² fiyatları
         </h2>
         <p className="text-base text-zinc-600">
-          Malzeme ve işçilik dahil başlangıç fiyatlarıdır. Ücretsiz keşif sonrası zemin durumuna göre kesin fiyat sözleşmesi yapılır.
+          Malzeme ve işçilik dahil KDV dahil tahmini başlangıç fiyatlarıdır. Kesin bedel ücretsiz keşif ve yazılı sözleşmeyle belirlenir.
         </p>
       </div>
 
@@ -74,7 +74,7 @@ export default function FiyatStratejisi2026() {
                   <td className="py-4 px-5 text-zinc-600 hidden md:table-cell">{item.category}</td>
                   <td className="py-4 px-5 text-zinc-600 hidden lg:table-cell">{item.thickness}</td>
                   <td className="py-4 px-5 font-semibold text-zinc-950 text-right sm:text-left whitespace-nowrap">
-                    {item.price} <span className="text-xs font-normal text-zinc-500">+ KDV</span>
+                    {item.price} <span className="text-xs font-normal text-zinc-500">KDV dahil</span>
                   </td>
                   <td className="py-4 px-5 text-right hidden sm:table-cell">
                     <button
