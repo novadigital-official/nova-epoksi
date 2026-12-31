@@ -5,8 +5,8 @@ import BeforeAfterSlider from '../../components/BeforeAfterSlider';
 import TrustBadges from '../../components/TrustBadges';
 
 export const metadata: Metadata = {
-  title: 'Kepez Epoksi Zemin Kaplama | Sanayi, Oto Servis & Depo Zemini — Nova Epoksi',
-  description: 'Antalya Kepez Akdeniz Sanayi Sitesi, depo, fabrika ve oto servisler için ağır yük multilayer epoksi zemin kaplama, beton silim ve poliüretan uygulama. Ücretsiz lazerli keşif: 0507 087 17 89.',
+  title: 'Kepez Epoksi Zemin Kaplama & Sanayi | Nova Epoksi',
+  description: 'Kepez Akdeniz Sanayi Sitesi, depo, fabrika ve oto servisler için multilayer epoksi zemin kaplama, beton silim ve ücretsiz lazerli keşif.',
   keywords: ['kepez epoksi zemin', 'akdeniz sanayi epoksi', 'kepez oto servis epoksi kaplama', 'kepez beton silim', 'antalya kepez zemin kaplama'],
   alternates: {
     canonical: 'https://www.antalyaepoksizemin.com.tr/kepez-epoksi-zemin',

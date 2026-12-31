@@ -29,7 +29,7 @@ export default function Navbar() {
 
         <div className="hidden sm:flex items-center gap-4 shrink-0">
           <a
-            href="tel:05070871789"
+            href="tel:+905070871789"
             className="text-sm font-semibold text-zinc-700 hover:text-zinc-950 transition-colors"
           >
             0507 087 17 89
@@ -69,7 +69,7 @@ export default function Navbar() {
           <a href="/#surec" onClick={() => setMobileMenuOpen(false)} className="block py-3 border-b border-zinc-100">Süreç</a>
           <a href="/#faq" onClick={() => setMobileMenuOpen(false)} className="block py-3 border-b border-zinc-100">Sorular</a>
           <div className="pt-3 grid grid-cols-2 gap-2.5">
-            <a href="tel:05070871789" className="text-center py-2.5 rounded-lg border border-zinc-300 font-semibold">Hemen Ara</a>
+            <a href="tel:+905070871789" className="text-center py-2.5 rounded-lg border border-zinc-300 font-semibold">Hemen Ara</a>
             <a href="https://wa.me/905070871789" target="_blank" rel="noopener noreferrer" className="text-center py-2.5 rounded-lg bg-zinc-950 text-white font-semibold">WhatsApp</a>
           </div>
         </div>

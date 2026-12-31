@@ -3,9 +3,10 @@ import LeadWizard from '../../components/LeadWizard';
 import BeforeAfterSlider from '../../components/BeforeAfterSlider';
 
 export const metadata: Metadata = {
-  title: 'Antalya Epoksi Zemin Kaplama Fiyatları | Ücretsiz Keşif Al',
-  description: 'Antalya fabrika, depo ve garaj epoksi zemin kaplama fiyatları. 15 dakikada keşif talebi oluşturun, yazılı işçilik garantili teslimat.',
-  robots: 'noindex, nofollow' // Google Ads ad-group landing page
+  title: 'Antalya Epoksi Zemin Fiyatları ve Keşif | Nova Epoksi',
+  description: 'Antalya fabrika, depo ve garaj epoksi zemin kaplama fiyatları. Ücretsiz yerinde nem ölçümü ve yazılı işçilik garantili teslimat.',
+  alternates: { canonical: 'https://www.antalyaepoksizemin.com.tr/teklif-al' },
+  robots: 'noindex, nofollow',
 };
 
 export default function TeklifAlPage() {
@@ -46,23 +47,23 @@ export default function TeklifAlPage() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div>
             <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-black bg-orange-500/10 text-orange-400 border border-orange-500/30 mb-4">
-              🔥 ANTALYA GENELİ 15 DAKİKADA KEŞİF
+              🔥 ANTALYA GENELİ ÜCRETSİZ YERİNDE KEŞİF
             </span>
             <h1 className="text-3xl sm:text-5xl font-black text-white leading-tight mb-4">
-              Antalya'da  Epoksi Zemin Kaplama
+              Antalya&apos;da Epoksi Zemin Kaplama
             </h1>
             <p className="text-slate-300 text-base sm:text-lg mb-6 leading-relaxed">
-              Fabrika, depo, garaj ve otopark alanlarınız için yazılı işçilik garantili, aşınmaz, tozumasız endüstriyel zemin dönüşümü.
+              Fabrika, depo, garaj ve otopark alanlarınız için yazılı işçilik garantili, aşınma dayanımlı ve tozumasız endüstriyel zemin sistemleri.
             </p>
 
             <div className="grid grid-cols-2 gap-4 mb-8">
               <div className="bg-slate-900 border border-slate-800 p-4 rounded-2xl">
-                <div className="text-2xl font-black text-orange-500">10 Yıl</div>
-                <div className="text-xs text-slate-400 font-bold">Malzeme & İşçilik Garantisi</div>
+                <div className="text-2xl font-black text-orange-500">2 - 5 Yıl</div>
+                <div className="text-xs text-slate-400 font-bold">Sözleşmeli İşçilik Garantisi</div>
               </div>
               <div className="bg-slate-900 border border-slate-800 p-4 rounded-2xl">
-                <div className="text-2xl font-black text-emerald-400">%100</div>
-                <div className="text-xs text-slate-400 font-bold">Aşınmaz & Tozumasız Yüzey</div>
+                <div className="text-2xl font-black text-emerald-400">Lazerli</div>
+                <div className="text-xs text-slate-400 font-bold">Ücretsiz Nem &amp; Zemin Ölçümü</div>
               </div>
             </div>
           </div>

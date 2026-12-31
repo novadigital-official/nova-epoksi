@@ -5,8 +5,8 @@ import BeforeAfterSlider from '../../components/BeforeAfterSlider';
 import TrustBadges from '../../components/TrustBadges';
 
 export const metadata: Metadata = {
-  title: 'Muratpaşa & Lara Epoksi Zemin | Klinik, Otel Mutfak & Showroom — Nova Epoksi',
-  description: 'Antalya Muratpaşa, Lara ve Kundu otelleri, özel klinikler, restoran mutfakları ve mağazalar için antibakteriyel hijyenik self-leveling epoksi ve HACCP uyumlu poliüretan zemin kaplama.',
+  title: 'Muratpaşa & Lara Epoksi Zemin Kaplama | Nova Epoksi',
+  description: 'Muratpaşa, Lara ve Kundu otelleri, klinikler, restoran mutfakları ve mağazalar için hijyenik self-leveling epoksi ve poliüretan zemin.',
   keywords: ['muratpaşa epoksi', 'lara epoksi zemin', 'klinik antibakteriyel epoksi antalya', 'otel mutfak poliüretan zemin'],
   alternates: {
     canonical: 'https://www.antalyaepoksizemin.com.tr/muratpasa-epoksi-zemin',

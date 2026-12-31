@@ -4,8 +4,8 @@ import BeforeAfterSlider from '../../components/BeforeAfterSlider';
 import TrustBadges from '../../components/TrustBadges';
 
 export const metadata: Metadata = {
-  title: 'Antalya Otopark Zemin Kaplama & Kaymaz Rampa Sistemleri — Nova Zemin',
-  description: 'Antalya site, rezidans, AVM ve oteller için kapalı otopark epoksi kaplama, kaymaz kuvars rampa sistemleri, otopark çizgisi ve yönlendirme boyaları.',
+  title: 'Antalya Otopark Epoksi Zemin Kaplama | Nova Epoksi',
+  description: 'Antalya site, rezidans, AVM ve oteller için kapalı otopark epoksi kaplama, kaymaz kuvars rampa sistemleri ve otopark çizgi boyaları.',
   keywords: [
     'antalya otopark epoksi',
     'otopark rampa kaymaz kaplama',
@@ -58,7 +58,7 @@ export default function AntalyaOtoparkZeminiPage() {
 
         <div className="flex items-center gap-3">
           <a
-            href="tel:05070871789"
+            href="tel:+905070871789"
             className="hidden sm:flex text-xs font-mono font-bold bg-slate-900 border border-slate-800 px-3.5 py-2 rounded-xl text-slate-300 hover:text-white"
           >
             📞 0507 087 17 89

@@ -41,7 +41,7 @@ export default function AntalyaEpoksiMasterSalesPage() {
                   WhatsApp'tan Keşif İste
                 </a>
                 <a
-                  href="tel:05070871789"
+                  href="tel:+905070871789"
                   className="bg-white hover:bg-zinc-50 text-zinc-950 border border-zinc-300 font-semibold px-6 py-3.5 rounded-xl text-sm transition-colors"
                 >
                   0507 087 17 89
@@ -145,7 +145,7 @@ export default function AntalyaEpoksiMasterSalesPage() {
             </div>
             <div className="flex flex-wrap gap-3">
               <a
-                href="tel:05070871789"
+                href="tel:+905070871789"
                 className="bg-zinc-900 hover:bg-zinc-800 text-white border border-zinc-700 font-semibold px-4 py-2.5 rounded-lg text-sm transition-colors"
               >
                 0507 087 17 89

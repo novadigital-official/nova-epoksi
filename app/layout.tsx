@@ -51,7 +51,7 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: '/images/real-factory.jpg',
+        url: '/images/og-epoksi.jpg',
         width: 1200,
         height: 630,
         alt: 'Antalya Epoksi Zemin Kaplama',
@@ -62,7 +62,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Antalya Epoksi Zemin Kaplama | Nova Epoksi',
     description: 'Antalya fabrika ve otopark epoksi zemin çözümleri.',
-    images: ['/images/real-factory.jpg'],
+    images: ['/images/og-epoksi.jpg'],
   },
   verification: {
     google: 'google683b96f9e18d1ed7',
@@ -85,7 +85,7 @@ const jsonLd = {
       'url': 'https://www.antalyaepoksizemin.com.tr/',
       'telephone': '+905070871789',
       'priceRange': '₺₺',
-      'image': 'https://www.antalyaepoksizemin.com.tr/images/real-factory.jpg',
+      'image': 'https://www.antalyaepoksizemin.com.tr/images/og-epoksi.jpg',
       'address': {
         '@type': 'PostalAddress',
         'addressLocality': 'Antalya',

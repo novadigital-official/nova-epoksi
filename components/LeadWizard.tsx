@@ -1,7 +1,6 @@
 'use client';
 
-import React, { useState, useTransition } from 'react';
-import { submitAntalyaLeadAction } from '../app/actions/antalyaLeadAction';
+import React, { useState } from 'react';
 
 const SQUARE_METER_OPTIONS = [
   { label: '0 - 100 m²', sub: 'Garaj, mağaza veya atölye' },
@@ -28,7 +27,8 @@ const ANTALYA_LOCATIONS = [
   'Alanya / Manavgat',
 ];
 
-export default function LeadWizard({ defaultSource = 'GOOGLE_ADS' }: { defaultSource?: string }) {
+export default function LeadWizard({ defaultSource: _defaultSource = 'GOOGLE_ADS' }: { defaultSource?: string }) {
+  void _defaultSource;
   const [currentStep, setCurrentStep] = useState<number>(1);
   const [selectedService, setSelectedService] = useState<string>(SERVICE_TYPE_OPTIONS[0].name);
   const [selectedSqM, setSelectedSqM] = useState<string>(SQUARE_METER_OPTIONS[1].label);
@@ -36,8 +36,7 @@ export default function LeadWizard({ defaultSource = 'GOOGLE_ADS' }: { defaultSo
   const [name, setName] = useState<string>('');
   const [phone, setPhone] = useState<string>('');
   const [kvkkAccepted, setKvkkAccepted] = useState<boolean>(false);
-  const [isPending, startTransition] = useTransition();
-  const [isSubmitted, setIsSubmitted] = useState<boolean>(false);
+  const [submittedWaUrl, setSubmittedWaUrl] = useState<string | null>(null);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
 
   const selectedOption = SERVICE_TYPE_OPTIONS.find((s) => s.name === selectedService) || SERVICE_TYPE_OPTIONS[0];
@@ -67,19 +66,8 @@ export default function LeadWizard({ defaultSource = 'GOOGLE_ADS' }: { defaultSo
       currency: 'TRY',
     });
 
-    window.open(whatsappUrl, '_blank');
-    setIsSubmitted(true);
-
-    startTransition(async () => {
-      await submitAntalyaLeadAction({
-        name,
-        phone,
-        serviceType: selectedService,
-        squareMeters: selectedSqM,
-        location: selectedLocation,
-        source: defaultSource as any,
-      });
-    });
+    window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+    setSubmittedWaUrl(whatsappUrl);
   };
 
   return (
@@ -93,22 +81,32 @@ export default function LeadWizard({ defaultSource = 'GOOGLE_ADS' }: { defaultSo
         Alan türünü ve büyüklüğünü seçin, ücretsiz nem ölçümü ve fiyat teklifi için sizi arayalım.
       </p>
 
-      {isSubmitted ? (
+      {submittedWaUrl ? (
         <div className="py-8 text-center space-y-4 bg-white border border-zinc-200 rounded-xl p-6 animate-fadeIn">
-          <h3 className="text-lg font-bold text-zinc-950">Talebiniz alındı</h3>
+          <h3 className="text-lg font-bold text-zinc-950">Talebiniz WhatsApp için hazır</h3>
           <p className="text-sm text-zinc-600">
-            Ekibimiz ücretsiz keşif randevusu için verdiğiniz numaradan dönüş yapacaktır.
+            WhatsApp otomatik açılmadıysa aşağıdaki butonla tek tıkla gönderebilirsiniz.
           </p>
-          <button
-            type="button"
-            onClick={() => {
-              setIsSubmitted(false);
-              setCurrentStep(1);
-            }}
-            className="px-5 py-2.5 bg-zinc-950 hover:bg-zinc-800 text-white font-semibold rounded-lg text-sm cursor-pointer"
-          >
-            Yeni talep oluştur
-          </button>
+          <div className="flex flex-wrap justify-center gap-2.5">
+            <a
+              href={submittedWaUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-5 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold rounded-lg text-sm"
+            >
+              WhatsApp&apos;ta Gönder
+            </a>
+            <button
+              type="button"
+              onClick={() => {
+                setSubmittedWaUrl(null);
+                setCurrentStep(1);
+              }}
+              className="px-5 py-2.5 bg-zinc-950 hover:bg-zinc-800 text-white font-semibold rounded-lg text-sm cursor-pointer"
+            >
+              Yeni talep oluştur
+            </button>
+          </div>
         </div>
       ) : (
         <form onSubmit={handleSubmit} className="space-y-5">
@@ -267,10 +265,9 @@ export default function LeadWizard({ defaultSource = 'GOOGLE_ADS' }: { defaultSo
                 </button>
                 <button
                   type="submit"
-                  disabled={isPending}
                   className="flex-1 bg-zinc-950 hover:bg-zinc-800 text-white font-semibold py-3.5 rounded-xl text-sm cursor-pointer transition-colors"
                 >
-                  {isPending ? 'Gönderiliyor...' : 'Keşif Talebi Gönder'}
+                  WhatsApp&apos;tan Keşif İste
                 </button>
               </div>
             </div>

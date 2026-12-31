@@ -4,9 +4,10 @@ import BeforeAfterSlider from '../../components/BeforeAfterSlider';
 import TrustBadges from '../../components/TrustBadges';
 
 export const metadata: Metadata = {
-  title: 'Antalya Fabrika Epoksi Zemin Kaplama Fiyatları & Keşif',
+  title: 'Antalya Fabrika Epoksi Kaplama Teklif | Nova Epoksi',
   description: 'Döşemealtı OSB ve Antalya genelinde fabrika ve depo epoksi zemin kaplama. Yazılı işçilik garantili multilayer ve self-leveling sistemler.',
-  robots: 'noindex, nofollow'
+  alternates: { canonical: 'https://www.antalyaepoksizemin.com.tr/antalya-fabrika-epoksi-teklif' },
+  robots: 'noindex, nofollow',
 };
 
 export default function FabrikaAdsLandingPage() {

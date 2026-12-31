@@ -5,8 +5,8 @@ import BeforeAfterSlider from '../../components/BeforeAfterSlider';
 import TrustBadges from '../../components/TrustBadges';
 
 export const metadata: Metadata = {
-  title: 'Konyaaltı Epoksi Zemin Kaplama | Site Otoparkı & Villa Garaj Zemini — Nova Epoksi',
-  description: 'Antalya Konyaaltı (Hurma, Liman, Uncalı, Gürsu, Molla Yusuf) lüks site kapalı otoparkları, villa garajları ve ticari işletmeler için garantili epoksi ve poliüretan zemin kaplama.',
+  title: 'Konyaaltı Epoksi Zemin & Garaj Kaplama | Nova Epoksi',
+  description: 'Konyaaltı (Hurma, Liman, Uncalı, Gürsu) site kapalı otoparkları, villa garajları ve iş yerleri için epoksi ve poliüretan zemin kaplama.',
   keywords: ['konyaaltı epoksi', 'konyaaltı otopark epoksi', 'villa garaj epoksi antalya', 'uncalı site otopark zemin kaplama'],
   alternates: {
     canonical: 'https://www.antalyaepoksizemin.com.tr/konyaalti-epoksi-zemin',

@@ -4,8 +4,8 @@ import BeforeAfterSlider from '../../components/BeforeAfterSlider';
 import TrustBadges from '../../components/TrustBadges';
 
 export const metadata: Metadata = {
-  title: 'Antalya Beton Silim ve Parlatma | Lityum Silikat Tozumaz Zemin — Nova Zemin',
-  description: 'Antalya OSB ve tüm sanayi tesislerinde elmas disklerle beton silim, parlatma ve lityum silikat tozumaz zemin uygulamaları. Ağır tonaj ve forklift trafiğine ömürlük çözüm.',
+  title: 'Antalya Beton Silim ve Parlatma | Nova Epoksi',
+  description: 'Antalya OSB ve sanayi tesislerinde elmas diskli beton silim, parlatma ve lityum silikat tozumaz zemin uygulamaları. Ücretsiz keşif.',
   keywords: [
     'antalya beton silim',
     'antalya beton parlatma',
@@ -58,7 +58,7 @@ export default function AntalyaBetonSilimPage() {
 
         <div className="flex items-center gap-3">
           <a
-            href="tel:05070871789"
+            href="tel:+905070871789"
             className="hidden sm:flex text-xs font-mono font-bold bg-slate-900 border border-slate-800 px-3.5 py-2 rounded-xl text-slate-300 hover:text-white"
           >
             📞 0507 087 17 89

@@ -34,7 +34,7 @@ export default function FloatingActionWidget() {
       
       {/* 1. Üst Buton: Telefonla Hemen Ara (Amber / Gold Action Sphere) */}
       <a
-        href="tel:05070871789"
+        href="tel:+905070871789"
         aria-label="Telefonla Hemen Ara: 0507 087 17 89"
         className="flex items-center justify-center w-12 h-12 sm:w-13 sm:h-13 rounded-full bg-[#D97706] hover:bg-[#B45309] text-white shadow-lg shadow-amber-900/20 border border-amber-400/30 transition-all duration-200 hover:scale-105 active:scale-95 group cursor-pointer"
       >
