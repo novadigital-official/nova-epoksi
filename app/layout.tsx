@@ -116,7 +116,26 @@ const jsonLd = {
         'Alanya',
         'Isparta OSB',
         'Burdur OSB'
-      ]
+      ],
+      'sameAs': [
+        'https://novadigital.com.tr/markalarimiz'
+      ],
+      'parentOrganization': {
+        '@type': 'Organization',
+        '@id': 'https://novadigital.com.tr/#organization',
+        'name': 'NOVA GLOBAL',
+        'legalName': 'NOVA GLOBAL BİLİŞİM TURİZM ORGANİZASYON DANIŞMANLIK VE LİMİTED ŞİRKETİ',
+        'url': 'https://novadigital.com.tr'
+      }
+    },
+    {
+      '@type': 'WebSite',
+      '@id': 'https://www.antalyaepoksizemin.com.tr/#website',
+      'url': 'https://www.antalyaepoksizemin.com.tr/',
+      'name': 'Nova Epoksi Antalya',
+      'inLanguage': 'tr-TR',
+      'dateModified': '2027-01-02',
+      'publisher': { '@id': 'https://novadigital.com.tr/#organization' }
     },
     {
       '@type': 'Service',
